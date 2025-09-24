@@ -10,7 +10,7 @@
 uint16_t yellow_time = YELLOW_TIME;
 uint16_t green_time = GREEN_TIME;
 uint8_t  light_status = IDLE;
-uint8_t ex3_counter = 0;
+uint16_t ex3_counter = 0;
 
 void Exercise3() {
 	///Traffic light will run like describe below:
@@ -23,34 +23,34 @@ void Exercise3() {
 	case IDLE:
 		idle();
 		light_status = ROAD1_YELLOW;
-		ex3_counter = yellow_time/1000;
+		ex3_counter = yellow_time/10;
 		break;
 	case ROAD1_YELLOW:
 		road1_yellow();
 		if (!ex3_counter) {
 			light_status = ROAD1_GREEN;
-			ex3_counter = green_time/1000;
+			ex3_counter = green_time/10;
 		}
 		break;
 	case ROAD1_GREEN:
 		road1_green();
 		if (!ex3_counter) {
 			light_status = ROAD2_YELLOW;
-			ex3_counter = yellow_time/1000;
+			ex3_counter = yellow_time/10;
 		}
 		break;
 	case ROAD2_YELLOW:
 		road2_yellow();
 		if (!ex3_counter) {
 			light_status = ROAD2_GREEN;
-			ex3_counter = green_time/1000;
+			ex3_counter = green_time/10;
 		}
 		break;
 	case ROAD2_GREEN:
 		road2_green();
 		if (!ex3_counter) {
 			light_status = ROAD1_YELLOW;
-			ex3_counter = yellow_time/1000;
+			ex3_counter = yellow_time/10;
 		}
 		break;
 	default:

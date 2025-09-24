@@ -26,6 +26,11 @@
 #include "Exercise3.h"
 #include "Exercise4.h"
 #include "Exercise5.h"
+#include "Exercise6.h"
+#include "Exercise7.h"
+#include "Exercise8.h"
+#include "Exercise9.h"
+#include "Exercise10.h"
 //#define RED_TIME 3000
 
 /* USER CODE END Includes */
@@ -76,12 +81,12 @@ void Exercise0();
 
 //void Exercise3();
 //void Exercise4();
-void Exercise5();
-void Exercise6();
-void Exercise7();
-void Exercise8();
-void Exercise9();
-void Exercise10();
+//void Exercise5();
+//void Exercise6();
+//void Exercise7();
+//void Exercise8();
+//void Exercise9();
+//void Exercise10();
 /* USER CODE END 0 */
 
 /**
@@ -121,8 +126,8 @@ int main(void)
   while (1)
   {
     /* USER CODE END WHILE */
-	  Excercise5();
-	  HAL_Delay(1000);
+	  Exercise10();
+	  HAL_Delay(10);
     /* USER CODE BEGIN 3 */
   }
   /* USER CODE END 3 */
@@ -188,7 +193,7 @@ static void MX_GPIO_Init(void)
   /*Configure GPIO pin Output Level */
   HAL_GPIO_WritePin(GPIOB, SEG7_A_Pin|SEG7_B_Pin|SEG7_C_Pin|SEG7_D1_Pin
                           |SEG7_E1_Pin|SEG7_F1_Pin|SEG7_G1_Pin|CLK11_Pin
-                          |CLK12_Pin|SEG7_D_Pin|SEG7_E_Pin|SEG7_F_Pin
+                          |CLK0_Pin|SEG7_D_Pin|SEG7_E_Pin|SEG7_F_Pin
                           |SEG7_G_Pin|SEG7_A1_Pin|SEG7_B1_Pin|SEG7_C1_Pin, GPIO_PIN_RESET);
 
   /*Configure GPIO pins : CLK1_Pin CLK2_Pin CLK3_Pin CLK4_Pin
@@ -206,11 +211,11 @@ static void MX_GPIO_Init(void)
 
   /*Configure GPIO pins : SEG7_A_Pin SEG7_B_Pin SEG7_C_Pin SEG7_D1_Pin
                            SEG7_E1_Pin SEG7_F1_Pin SEG7_G1_Pin CLK11_Pin
-                           CLK12_Pin SEG7_D_Pin SEG7_E_Pin SEG7_F_Pin
+                           CLK0_Pin SEG7_D_Pin SEG7_E_Pin SEG7_F_Pin
                            SEG7_G_Pin SEG7_A1_Pin SEG7_B1_Pin SEG7_C1_Pin */
   GPIO_InitStruct.Pin = SEG7_A_Pin|SEG7_B_Pin|SEG7_C_Pin|SEG7_D1_Pin
                           |SEG7_E1_Pin|SEG7_F1_Pin|SEG7_G1_Pin|CLK11_Pin
-                          |CLK12_Pin|SEG7_D_Pin|SEG7_E_Pin|SEG7_F_Pin
+                          |CLK0_Pin|SEG7_D_Pin|SEG7_E_Pin|SEG7_F_Pin
                           |SEG7_G_Pin|SEG7_A1_Pin|SEG7_B1_Pin|SEG7_C1_Pin;
   GPIO_InitStruct.Mode = GPIO_MODE_OUTPUT_PP;
   GPIO_InitStruct.Pull = GPIO_NOPULL;

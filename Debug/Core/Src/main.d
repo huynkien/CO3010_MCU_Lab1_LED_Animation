@@ -23,7 +23,10 @@ Core/Src/main.o: ../Core/Src/main.c ../Core/Inc/main.h \
  ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h \
  ../Core/Inc/Exercise1.h ../Core/Inc/main.h ../Core/Inc/Exercise2.h \
  ../Core/Inc/Exercise3.h ../Core/Inc/Exercise4.h ../Core/Inc/Exercise5.h \
- ../Core/Inc/Exercise3.h ../Core/Inc/Exercise4.h
+ ../Core/Inc/Exercise3.h ../Core/Inc/Exercise4.h ../Core/Inc/Exercise6.h \
+ ../Core/Inc/Exercise7.h ../Core/Inc/Exercise8.h ../Core/Inc/Exercise7.h \
+ ../Core/Inc/Exercise9.h ../Core/Inc/Exercise10.h ../Core/Inc/Exercise8.h \
+ ../Core/Inc/Exercise9.h
 ../Core/Inc/main.h:
 ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h:
 ../Core/Inc/stm32f1xx_hal_conf.h:
@@ -55,3 +58,11 @@ Core/Src/main.o: ../Core/Src/main.c ../Core/Inc/main.h \
 ../Core/Inc/Exercise5.h:
 ../Core/Inc/Exercise3.h:
 ../Core/Inc/Exercise4.h:
+../Core/Inc/Exercise6.h:
+../Core/Inc/Exercise7.h:
+../Core/Inc/Exercise8.h:
+../Core/Inc/Exercise7.h:
+../Core/Inc/Exercise9.h:
+../Core/Inc/Exercise10.h:
+../Core/Inc/Exercise8.h:
+../Core/Inc/Exercise9.h:

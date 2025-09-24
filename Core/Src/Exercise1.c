@@ -7,7 +7,7 @@
 
 #include "Exercise1.h"
 
-uint8_t ex1_counter = 2;
+uint8_t ex1_counter = 200;
 
 uint8_t led_red_state = X1_LED_OFF;
 uint8_t led_yellow_state = X1_LED_OFF;
@@ -25,8 +25,8 @@ void Exercise1() {
 			HAL_GPIO_WritePin(LED_YELLOW_GPIO_Port, LED_YELLOW_Pin, X1_LED_ON);
 			led_yellow_state = !led_yellow_state;
 		}
-		ex1_counter = 2;
+		ex1_counter = 200;
 	}
-	HAL_Delay(1000);
+//	HAL_Delay(1000);
 }
 

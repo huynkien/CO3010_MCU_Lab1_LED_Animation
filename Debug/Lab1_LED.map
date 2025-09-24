@@ -102,14 +102,14 @@ Discarded input sections
  .bss           0x0000000000000000        0x0 ./Core/Src/Exercise1.o
  .data.ex1_counter
                 0x0000000000000000        0x1 ./Core/Src/Exercise1.o
- .data.led_red_state
+ .bss.led_red_state
                 0x0000000000000000        0x1 ./Core/Src/Exercise1.o
- .data.led_yellow_state
+ .bss.led_yellow_state
                 0x0000000000000000        0x1 ./Core/Src/Exercise1.o
  .text.Exercise1
-                0x0000000000000000       0xb0 ./Core/Src/Exercise1.o
- .debug_info    0x0000000000000000      0x1e1 ./Core/Src/Exercise1.o
- .debug_abbrev  0x0000000000000000      0x119 ./Core/Src/Exercise1.o
+                0x0000000000000000       0xa8 ./Core/Src/Exercise1.o
+ .debug_info    0x0000000000000000      0x1ce ./Core/Src/Exercise1.o
+ .debug_abbrev  0x0000000000000000      0x104 ./Core/Src/Exercise1.o
  .debug_aranges
                 0x0000000000000000       0x20 ./Core/Src/Exercise1.o
  .debug_rnglists
@@ -149,14 +149,87 @@ Discarded input sections
  .debug_macro   0x0000000000000000      0x183 ./Core/Src/Exercise1.o
  .debug_macro   0x0000000000000000      0x140 ./Core/Src/Exercise1.o
  .debug_macro   0x0000000000000000       0x69 ./Core/Src/Exercise1.o
- .debug_macro   0x0000000000000000       0xf4 ./Core/Src/Exercise1.o
+ .debug_macro   0x0000000000000000      0x184 ./Core/Src/Exercise1.o
  .debug_macro   0x0000000000000000       0x10 ./Core/Src/Exercise1.o
- .debug_line    0x0000000000000000      0x6df ./Core/Src/Exercise1.o
- .debug_str     0x0000000000000000    0x78d60 ./Core/Src/Exercise1.o
+ .debug_line    0x0000000000000000      0x6dc ./Core/Src/Exercise1.o
+ .debug_str     0x0000000000000000    0x78f4d ./Core/Src/Exercise1.o
  .comment       0x0000000000000000       0x44 ./Core/Src/Exercise1.o
  .debug_frame   0x0000000000000000       0x2c ./Core/Src/Exercise1.o
  .ARM.attributes
                 0x0000000000000000       0x2d ./Core/Src/Exercise1.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise10.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise10.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise10.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise10.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise10.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise10.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise10.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise10.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise10.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise10.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise10.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise10.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise10.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise10.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise10.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise10.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise10.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise10.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise10.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise10.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise10.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise10.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise10.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise10.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise10.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise10.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise10.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise10.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise10.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise10.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise10.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise10.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise10.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise10.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise10.o
+ .text          0x0000000000000000        0x0 ./Core/Src/Exercise10.o
+ .data          0x0000000000000000        0x0 ./Core/Src/Exercise10.o
+ .bss           0x0000000000000000        0x0 ./Core/Src/Exercise10.o
+ .debug_macro   0x0000000000000000      0xa9c ./Core/Src/Exercise10.o
+ .debug_macro   0x0000000000000000      0x20f ./Core/Src/Exercise10.o
+ .debug_macro   0x0000000000000000       0x2e ./Core/Src/Exercise10.o
+ .debug_macro   0x0000000000000000       0x22 ./Core/Src/Exercise10.o
+ .debug_macro   0x0000000000000000       0x22 ./Core/Src/Exercise10.o
+ .debug_macro   0x0000000000000000       0x8e ./Core/Src/Exercise10.o
+ .debug_macro   0x0000000000000000       0x51 ./Core/Src/Exercise10.o
+ .debug_macro   0x0000000000000000      0x103 ./Core/Src/Exercise10.o
+ .debug_macro   0x0000000000000000       0x6a ./Core/Src/Exercise10.o
+ .debug_macro   0x0000000000000000      0x1df ./Core/Src/Exercise10.o
+ .debug_macro   0x0000000000000000       0x1c ./Core/Src/Exercise10.o
+ .debug_macro   0x0000000000000000       0x22 ./Core/Src/Exercise10.o
+ .debug_macro   0x0000000000000000       0xbd ./Core/Src/Exercise10.o
+ .debug_macro   0x0000000000000000      0xd23 ./Core/Src/Exercise10.o
+ .debug_macro   0x0000000000000000     0xde75 ./Core/Src/Exercise10.o
+ .debug_macro   0x0000000000000000       0x6d ./Core/Src/Exercise10.o
+ .debug_macro   0x0000000000000000     0x34a2 ./Core/Src/Exercise10.o
+ .debug_macro   0x0000000000000000      0x174 ./Core/Src/Exercise10.o
+ .debug_macro   0x0000000000000000       0x5c ./Core/Src/Exercise10.o
+ .debug_macro   0x0000000000000000      0x5bc ./Core/Src/Exercise10.o
+ .debug_macro   0x0000000000000000      0x1b7 ./Core/Src/Exercise10.o
+ .debug_macro   0x0000000000000000      0x1cb ./Core/Src/Exercise10.o
+ .debug_macro   0x0000000000000000      0x114 ./Core/Src/Exercise10.o
+ .debug_macro   0x0000000000000000      0x1b2 ./Core/Src/Exercise10.o
+ .debug_macro   0x0000000000000000       0x27 ./Core/Src/Exercise10.o
+ .debug_macro   0x0000000000000000      0x12f ./Core/Src/Exercise10.o
+ .debug_macro   0x0000000000000000      0x1bc ./Core/Src/Exercise10.o
+ .debug_macro   0x0000000000000000       0x34 ./Core/Src/Exercise10.o
+ .debug_macro   0x0000000000000000       0x3c ./Core/Src/Exercise10.o
+ .debug_macro   0x0000000000000000       0x57 ./Core/Src/Exercise10.o
+ .debug_macro   0x0000000000000000       0x87 ./Core/Src/Exercise10.o
+ .debug_macro   0x0000000000000000      0x183 ./Core/Src/Exercise10.o
+ .debug_macro   0x0000000000000000      0x140 ./Core/Src/Exercise10.o
+ .debug_macro   0x0000000000000000       0x69 ./Core/Src/Exercise10.o
+ .debug_macro   0x0000000000000000      0x184 ./Core/Src/Exercise10.o
  .group         0x0000000000000000        0xc ./Core/Src/Exercise2.o
  .group         0x0000000000000000        0xc ./Core/Src/Exercise2.o
  .group         0x0000000000000000        0xc ./Core/Src/Exercise2.o
@@ -199,17 +272,17 @@ Discarded input sections
  .bss.traffic_light_status
                 0x0000000000000000        0x1 ./Core/Src/Exercise2.o
  .data.ex2_counter
-                0x0000000000000000        0x1 ./Core/Src/Exercise2.o
+                0x0000000000000000        0x2 ./Core/Src/Exercise2.o
  .text.Exercise2
-                0x0000000000000000       0xc0 ./Core/Src/Exercise2.o
+                0x0000000000000000       0xbc ./Core/Src/Exercise2.o
  .text.Idle     0x0000000000000000       0x2c ./Core/Src/Exercise2.o
  .text.Red_on   0x0000000000000000       0x2c ./Core/Src/Exercise2.o
  .text.Yellow_on
                 0x0000000000000000       0x2c ./Core/Src/Exercise2.o
  .text.Green_on
                 0x0000000000000000       0x2c ./Core/Src/Exercise2.o
- .debug_info    0x0000000000000000      0x234 ./Core/Src/Exercise2.o
- .debug_abbrev  0x0000000000000000      0x139 ./Core/Src/Exercise2.o
+ .debug_info    0x0000000000000000      0x225 ./Core/Src/Exercise2.o
+ .debug_abbrev  0x0000000000000000      0x122 ./Core/Src/Exercise2.o
  .debug_aranges
                 0x0000000000000000       0x40 ./Core/Src/Exercise2.o
  .debug_rnglists
@@ -249,10 +322,10 @@ Discarded input sections
  .debug_macro   0x0000000000000000      0x183 ./Core/Src/Exercise2.o
  .debug_macro   0x0000000000000000      0x140 ./Core/Src/Exercise2.o
  .debug_macro   0x0000000000000000       0x69 ./Core/Src/Exercise2.o
- .debug_macro   0x0000000000000000       0xf4 ./Core/Src/Exercise2.o
+ .debug_macro   0x0000000000000000      0x184 ./Core/Src/Exercise2.o
  .debug_macro   0x0000000000000000       0x10 ./Core/Src/Exercise2.o
- .debug_line    0x0000000000000000      0x761 ./Core/Src/Exercise2.o
- .debug_str     0x0000000000000000    0x78d9f ./Core/Src/Exercise2.o
+ .debug_line    0x0000000000000000      0x75e ./Core/Src/Exercise2.o
+ .debug_str     0x0000000000000000    0x78f8c ./Core/Src/Exercise2.o
  .comment       0x0000000000000000       0x44 ./Core/Src/Exercise2.o
  .debug_frame   0x0000000000000000       0x9c ./Core/Src/Exercise2.o
  .ARM.attributes
@@ -296,12 +369,32 @@ Discarded input sections
  .text          0x0000000000000000        0x0 ./Core/Src/Exercise3.o
  .data          0x0000000000000000        0x0 ./Core/Src/Exercise3.o
  .bss           0x0000000000000000        0x0 ./Core/Src/Exercise3.o
+ .data.yellow_time
+                0x0000000000000000        0x2 ./Core/Src/Exercise3.o
+ .data.green_time
+                0x0000000000000000        0x2 ./Core/Src/Exercise3.o
  .bss.light_status
                 0x0000000000000000        0x1 ./Core/Src/Exercise3.o
  .bss.ex3_counter
-                0x0000000000000000        0x1 ./Core/Src/Exercise3.o
+                0x0000000000000000        0x2 ./Core/Src/Exercise3.o
  .text.Exercise3
-                0x0000000000000000      0x120 ./Core/Src/Exercise3.o
+                0x0000000000000000      0x114 ./Core/Src/Exercise3.o
+ .text.idle     0x0000000000000000       0x50 ./Core/Src/Exercise3.o
+ .text.road1_yellow
+                0x0000000000000000       0x50 ./Core/Src/Exercise3.o
+ .text.road1_green
+                0x0000000000000000       0x50 ./Core/Src/Exercise3.o
+ .text.road2_yellow
+                0x0000000000000000       0x50 ./Core/Src/Exercise3.o
+ .text.road2_green
+                0x0000000000000000       0x50 ./Core/Src/Exercise3.o
+ .debug_info    0x0000000000000000      0x267 ./Core/Src/Exercise3.o
+ .debug_abbrev  0x0000000000000000      0x11a ./Core/Src/Exercise3.o
+ .debug_aranges
+                0x0000000000000000       0x48 ./Core/Src/Exercise3.o
+ .debug_rnglists
+                0x0000000000000000       0x32 ./Core/Src/Exercise3.o
+ .debug_macro   0x0000000000000000      0x1a0 ./Core/Src/Exercise3.o
  .debug_macro   0x0000000000000000      0xa9c ./Core/Src/Exercise3.o
  .debug_macro   0x0000000000000000      0x20f ./Core/Src/Exercise3.o
  .debug_macro   0x0000000000000000       0x2e ./Core/Src/Exercise3.o
@@ -336,7 +429,14 @@ Discarded input sections
  .debug_macro   0x0000000000000000      0x183 ./Core/Src/Exercise3.o
  .debug_macro   0x0000000000000000      0x140 ./Core/Src/Exercise3.o
  .debug_macro   0x0000000000000000       0x69 ./Core/Src/Exercise3.o
- .debug_macro   0x0000000000000000       0xf4 ./Core/Src/Exercise3.o
+ .debug_macro   0x0000000000000000      0x184 ./Core/Src/Exercise3.o
+ .debug_macro   0x0000000000000000       0x1c ./Core/Src/Exercise3.o
+ .debug_line    0x0000000000000000      0x794 ./Core/Src/Exercise3.o
+ .debug_str     0x0000000000000000    0x78fef ./Core/Src/Exercise3.o
+ .comment       0x0000000000000000       0x44 ./Core/Src/Exercise3.o
+ .debug_frame   0x0000000000000000       0xb8 ./Core/Src/Exercise3.o
+ .ARM.attributes
+                0x0000000000000000       0x2d ./Core/Src/Exercise3.o
  .group         0x0000000000000000        0xc ./Core/Src/Exercise4.o
  .group         0x0000000000000000        0xc ./Core/Src/Exercise4.o
  .group         0x0000000000000000        0xc ./Core/Src/Exercise4.o
@@ -375,10 +475,24 @@ Discarded input sections
  .text          0x0000000000000000        0x0 ./Core/Src/Exercise4.o
  .data          0x0000000000000000        0x0 ./Core/Src/Exercise4.o
  .bss           0x0000000000000000        0x0 ./Core/Src/Exercise4.o
- .bss.ex4_counter
+ .data.ex4_counter
                 0x0000000000000000        0x1 ./Core/Src/Exercise4.o
+ .bss.num       0x0000000000000000        0x1 ./Core/Src/Exercise4.o
+ .rodata.SEG7_MAT
+                0x0000000000000000        0xa ./Core/Src/Exercise4.o
+ .text.display7SEG
+                0x0000000000000000       0xcc ./Core/Src/Exercise4.o
+ .text.display7SEG_1
+                0x0000000000000000       0xd8 ./Core/Src/Exercise4.o
  .text.Exercise4
-                0x0000000000000000       0x4c ./Core/Src/Exercise4.o
+                0x0000000000000000      0x1b0 ./Core/Src/Exercise4.o
+ .debug_info    0x0000000000000000      0x235 ./Core/Src/Exercise4.o
+ .debug_abbrev  0x0000000000000000      0x174 ./Core/Src/Exercise4.o
+ .debug_aranges
+                0x0000000000000000       0x30 ./Core/Src/Exercise4.o
+ .debug_rnglists
+                0x0000000000000000       0x22 ./Core/Src/Exercise4.o
+ .debug_macro   0x0000000000000000      0x19b ./Core/Src/Exercise4.o
  .debug_macro   0x0000000000000000      0xa9c ./Core/Src/Exercise4.o
  .debug_macro   0x0000000000000000      0x20f ./Core/Src/Exercise4.o
  .debug_macro   0x0000000000000000       0x2e ./Core/Src/Exercise4.o
@@ -413,7 +527,13 @@ Discarded input sections
  .debug_macro   0x0000000000000000      0x183 ./Core/Src/Exercise4.o
  .debug_macro   0x0000000000000000      0x140 ./Core/Src/Exercise4.o
  .debug_macro   0x0000000000000000       0x69 ./Core/Src/Exercise4.o
- .debug_macro   0x0000000000000000       0xf4 ./Core/Src/Exercise4.o
+ .debug_macro   0x0000000000000000      0x184 ./Core/Src/Exercise4.o
+ .debug_line    0x0000000000000000      0x80d ./Core/Src/Exercise4.o
+ .debug_str     0x0000000000000000    0x78f38 ./Core/Src/Exercise4.o
+ .comment       0x0000000000000000       0x44 ./Core/Src/Exercise4.o
+ .debug_frame   0x0000000000000000       0x74 ./Core/Src/Exercise4.o
+ .ARM.attributes
+                0x0000000000000000       0x2d ./Core/Src/Exercise4.o
  .group         0x0000000000000000        0xc ./Core/Src/Exercise5.o
  .group         0x0000000000000000        0xc ./Core/Src/Exercise5.o
  .group         0x0000000000000000        0xc ./Core/Src/Exercise5.o
@@ -453,6 +573,19 @@ Discarded input sections
  .text          0x0000000000000000        0x0 ./Core/Src/Exercise5.o
  .data          0x0000000000000000        0x0 ./Core/Src/Exercise5.o
  .bss           0x0000000000000000        0x0 ./Core/Src/Exercise5.o
+ .bss.ex5_light_status
+                0x0000000000000000        0x1 ./Core/Src/Exercise5.o
+ .data.ex5_counter
+                0x0000000000000000        0x2 ./Core/Src/Exercise5.o
+ .text.Exercise5
+                0x0000000000000000      0x23c ./Core/Src/Exercise5.o
+ .debug_info    0x0000000000000000      0x1b7 ./Core/Src/Exercise5.o
+ .debug_abbrev  0x0000000000000000       0xe4 ./Core/Src/Exercise5.o
+ .debug_aranges
+                0x0000000000000000       0x20 ./Core/Src/Exercise5.o
+ .debug_rnglists
+                0x0000000000000000       0x14 ./Core/Src/Exercise5.o
+ .debug_macro   0x0000000000000000      0x1ae ./Core/Src/Exercise5.o
  .debug_macro   0x0000000000000000      0xa9c ./Core/Src/Exercise5.o
  .debug_macro   0x0000000000000000      0x20f ./Core/Src/Exercise5.o
  .debug_macro   0x0000000000000000       0x2e ./Core/Src/Exercise5.o
@@ -487,7 +620,362 @@ Discarded input sections
  .debug_macro   0x0000000000000000      0x183 ./Core/Src/Exercise5.o
  .debug_macro   0x0000000000000000      0x140 ./Core/Src/Exercise5.o
  .debug_macro   0x0000000000000000       0x69 ./Core/Src/Exercise5.o
- .debug_macro   0x0000000000000000       0xf4 ./Core/Src/Exercise5.o
+ .debug_macro   0x0000000000000000      0x184 ./Core/Src/Exercise5.o
+ .debug_macro   0x0000000000000000       0x22 ./Core/Src/Exercise5.o
+ .debug_line    0x0000000000000000      0x7aa ./Core/Src/Exercise5.o
+ .debug_str     0x0000000000000000    0x78fd3 ./Core/Src/Exercise5.o
+ .comment       0x0000000000000000       0x44 ./Core/Src/Exercise5.o
+ .debug_frame   0x0000000000000000       0x2c ./Core/Src/Exercise5.o
+ .ARM.attributes
+                0x0000000000000000       0x2d ./Core/Src/Exercise5.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise6.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise6.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise6.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise6.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise6.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise6.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise6.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise6.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise6.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise6.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise6.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise6.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise6.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise6.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise6.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise6.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise6.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise6.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise6.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise6.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise6.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise6.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise6.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise6.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise6.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise6.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise6.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise6.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise6.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise6.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise6.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise6.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise6.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise6.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise6.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise6.o
+ .text          0x0000000000000000        0x0 ./Core/Src/Exercise6.o
+ .data          0x0000000000000000        0x0 ./Core/Src/Exercise6.o
+ .bss           0x0000000000000000        0x0 ./Core/Src/Exercise6.o
+ .data.ex6_counter
+                0x0000000000000000        0x2 ./Core/Src/Exercise6.o
+ .bss.ledn_on   0x0000000000000000        0x1 ./Core/Src/Exercise6.o
+ .text.Exercise6
+                0x0000000000000000      0x2b8 ./Core/Src/Exercise6.o
+ .debug_info    0x0000000000000000      0x1bc ./Core/Src/Exercise6.o
+ .debug_abbrev  0x0000000000000000      0x102 ./Core/Src/Exercise6.o
+ .debug_aranges
+                0x0000000000000000       0x20 ./Core/Src/Exercise6.o
+ .debug_rnglists
+                0x0000000000000000       0x14 ./Core/Src/Exercise6.o
+ .debug_macro   0x0000000000000000      0x1a0 ./Core/Src/Exercise6.o
+ .debug_macro   0x0000000000000000      0xa9c ./Core/Src/Exercise6.o
+ .debug_macro   0x0000000000000000      0x20f ./Core/Src/Exercise6.o
+ .debug_macro   0x0000000000000000       0x2e ./Core/Src/Exercise6.o
+ .debug_macro   0x0000000000000000       0x22 ./Core/Src/Exercise6.o
+ .debug_macro   0x0000000000000000       0x22 ./Core/Src/Exercise6.o
+ .debug_macro   0x0000000000000000       0x8e ./Core/Src/Exercise6.o
+ .debug_macro   0x0000000000000000       0x51 ./Core/Src/Exercise6.o
+ .debug_macro   0x0000000000000000      0x103 ./Core/Src/Exercise6.o
+ .debug_macro   0x0000000000000000       0x6a ./Core/Src/Exercise6.o
+ .debug_macro   0x0000000000000000      0x1df ./Core/Src/Exercise6.o
+ .debug_macro   0x0000000000000000       0x1c ./Core/Src/Exercise6.o
+ .debug_macro   0x0000000000000000       0x22 ./Core/Src/Exercise6.o
+ .debug_macro   0x0000000000000000       0xbd ./Core/Src/Exercise6.o
+ .debug_macro   0x0000000000000000      0xd23 ./Core/Src/Exercise6.o
+ .debug_macro   0x0000000000000000     0xde75 ./Core/Src/Exercise6.o
+ .debug_macro   0x0000000000000000       0x6d ./Core/Src/Exercise6.o
+ .debug_macro   0x0000000000000000     0x34a2 ./Core/Src/Exercise6.o
+ .debug_macro   0x0000000000000000      0x174 ./Core/Src/Exercise6.o
+ .debug_macro   0x0000000000000000       0x5c ./Core/Src/Exercise6.o
+ .debug_macro   0x0000000000000000      0x5bc ./Core/Src/Exercise6.o
+ .debug_macro   0x0000000000000000      0x1b7 ./Core/Src/Exercise6.o
+ .debug_macro   0x0000000000000000      0x1cb ./Core/Src/Exercise6.o
+ .debug_macro   0x0000000000000000      0x114 ./Core/Src/Exercise6.o
+ .debug_macro   0x0000000000000000      0x1b2 ./Core/Src/Exercise6.o
+ .debug_macro   0x0000000000000000       0x27 ./Core/Src/Exercise6.o
+ .debug_macro   0x0000000000000000      0x12f ./Core/Src/Exercise6.o
+ .debug_macro   0x0000000000000000      0x1bc ./Core/Src/Exercise6.o
+ .debug_macro   0x0000000000000000       0x34 ./Core/Src/Exercise6.o
+ .debug_macro   0x0000000000000000       0x3c ./Core/Src/Exercise6.o
+ .debug_macro   0x0000000000000000       0x57 ./Core/Src/Exercise6.o
+ .debug_macro   0x0000000000000000       0x87 ./Core/Src/Exercise6.o
+ .debug_macro   0x0000000000000000      0x183 ./Core/Src/Exercise6.o
+ .debug_macro   0x0000000000000000      0x140 ./Core/Src/Exercise6.o
+ .debug_macro   0x0000000000000000       0x69 ./Core/Src/Exercise6.o
+ .debug_macro   0x0000000000000000      0x184 ./Core/Src/Exercise6.o
+ .debug_macro   0x0000000000000000       0x10 ./Core/Src/Exercise6.o
+ .debug_line    0x0000000000000000      0x7a7 ./Core/Src/Exercise6.o
+ .debug_str     0x0000000000000000    0x78f38 ./Core/Src/Exercise6.o
+ .comment       0x0000000000000000       0x44 ./Core/Src/Exercise6.o
+ .debug_frame   0x0000000000000000       0x2c ./Core/Src/Exercise6.o
+ .ARM.attributes
+                0x0000000000000000       0x2d ./Core/Src/Exercise6.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise7.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise7.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise7.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise7.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise7.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise7.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise7.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise7.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise7.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise7.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise7.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise7.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise7.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise7.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise7.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise7.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise7.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise7.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise7.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise7.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise7.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise7.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise7.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise7.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise7.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise7.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise7.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise7.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise7.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise7.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise7.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise7.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise7.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise7.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise7.o
+ .text          0x0000000000000000        0x0 ./Core/Src/Exercise7.o
+ .data          0x0000000000000000        0x0 ./Core/Src/Exercise7.o
+ .bss           0x0000000000000000        0x0 ./Core/Src/Exercise7.o
+ .data.ex7_counter
+                0x0000000000000000        0x1 ./Core/Src/Exercise7.o
+ .data.clock_status
+                0x0000000000000000        0x1 ./Core/Src/Exercise7.o
+ .text.setLed2TestClear
+                0x0000000000000000       0x68 ./Core/Src/Exercise7.o
+ .text.Exercise7
+                0x0000000000000000       0x64 ./Core/Src/Exercise7.o
+ .debug_macro   0x0000000000000000      0xa9c ./Core/Src/Exercise7.o
+ .debug_macro   0x0000000000000000      0x20f ./Core/Src/Exercise7.o
+ .debug_macro   0x0000000000000000       0x2e ./Core/Src/Exercise7.o
+ .debug_macro   0x0000000000000000       0x22 ./Core/Src/Exercise7.o
+ .debug_macro   0x0000000000000000       0x22 ./Core/Src/Exercise7.o
+ .debug_macro   0x0000000000000000       0x8e ./Core/Src/Exercise7.o
+ .debug_macro   0x0000000000000000       0x51 ./Core/Src/Exercise7.o
+ .debug_macro   0x0000000000000000      0x103 ./Core/Src/Exercise7.o
+ .debug_macro   0x0000000000000000       0x6a ./Core/Src/Exercise7.o
+ .debug_macro   0x0000000000000000      0x1df ./Core/Src/Exercise7.o
+ .debug_macro   0x0000000000000000       0x1c ./Core/Src/Exercise7.o
+ .debug_macro   0x0000000000000000       0x22 ./Core/Src/Exercise7.o
+ .debug_macro   0x0000000000000000       0xbd ./Core/Src/Exercise7.o
+ .debug_macro   0x0000000000000000      0xd23 ./Core/Src/Exercise7.o
+ .debug_macro   0x0000000000000000     0xde75 ./Core/Src/Exercise7.o
+ .debug_macro   0x0000000000000000       0x6d ./Core/Src/Exercise7.o
+ .debug_macro   0x0000000000000000     0x34a2 ./Core/Src/Exercise7.o
+ .debug_macro   0x0000000000000000      0x174 ./Core/Src/Exercise7.o
+ .debug_macro   0x0000000000000000       0x5c ./Core/Src/Exercise7.o
+ .debug_macro   0x0000000000000000      0x5bc ./Core/Src/Exercise7.o
+ .debug_macro   0x0000000000000000      0x1b7 ./Core/Src/Exercise7.o
+ .debug_macro   0x0000000000000000      0x1cb ./Core/Src/Exercise7.o
+ .debug_macro   0x0000000000000000      0x114 ./Core/Src/Exercise7.o
+ .debug_macro   0x0000000000000000      0x1b2 ./Core/Src/Exercise7.o
+ .debug_macro   0x0000000000000000       0x27 ./Core/Src/Exercise7.o
+ .debug_macro   0x0000000000000000      0x12f ./Core/Src/Exercise7.o
+ .debug_macro   0x0000000000000000      0x1bc ./Core/Src/Exercise7.o
+ .debug_macro   0x0000000000000000       0x34 ./Core/Src/Exercise7.o
+ .debug_macro   0x0000000000000000       0x3c ./Core/Src/Exercise7.o
+ .debug_macro   0x0000000000000000       0x57 ./Core/Src/Exercise7.o
+ .debug_macro   0x0000000000000000       0x87 ./Core/Src/Exercise7.o
+ .debug_macro   0x0000000000000000      0x183 ./Core/Src/Exercise7.o
+ .debug_macro   0x0000000000000000      0x140 ./Core/Src/Exercise7.o
+ .debug_macro   0x0000000000000000       0x69 ./Core/Src/Exercise7.o
+ .debug_macro   0x0000000000000000      0x184 ./Core/Src/Exercise7.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise8.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise8.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise8.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise8.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise8.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise8.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise8.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise8.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise8.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise8.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise8.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise8.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise8.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise8.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise8.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise8.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise8.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise8.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise8.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise8.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise8.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise8.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise8.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise8.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise8.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise8.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise8.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise8.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise8.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise8.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise8.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise8.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise8.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise8.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise8.o
+ .text          0x0000000000000000        0x0 ./Core/Src/Exercise8.o
+ .data          0x0000000000000000        0x0 ./Core/Src/Exercise8.o
+ .bss           0x0000000000000000        0x0 ./Core/Src/Exercise8.o
+ .data.ex8_counter
+                0x0000000000000000        0x1 ./Core/Src/Exercise8.o
+ .text.Exercise8
+                0x0000000000000000       0x60 ./Core/Src/Exercise8.o
+ .bss.ledn.0    0x0000000000000000        0x1 ./Core/Src/Exercise8.o
+ .debug_macro   0x0000000000000000      0xa9c ./Core/Src/Exercise8.o
+ .debug_macro   0x0000000000000000      0x20f ./Core/Src/Exercise8.o
+ .debug_macro   0x0000000000000000       0x2e ./Core/Src/Exercise8.o
+ .debug_macro   0x0000000000000000       0x22 ./Core/Src/Exercise8.o
+ .debug_macro   0x0000000000000000       0x22 ./Core/Src/Exercise8.o
+ .debug_macro   0x0000000000000000       0x8e ./Core/Src/Exercise8.o
+ .debug_macro   0x0000000000000000       0x51 ./Core/Src/Exercise8.o
+ .debug_macro   0x0000000000000000      0x103 ./Core/Src/Exercise8.o
+ .debug_macro   0x0000000000000000       0x6a ./Core/Src/Exercise8.o
+ .debug_macro   0x0000000000000000      0x1df ./Core/Src/Exercise8.o
+ .debug_macro   0x0000000000000000       0x1c ./Core/Src/Exercise8.o
+ .debug_macro   0x0000000000000000       0x22 ./Core/Src/Exercise8.o
+ .debug_macro   0x0000000000000000       0xbd ./Core/Src/Exercise8.o
+ .debug_macro   0x0000000000000000      0xd23 ./Core/Src/Exercise8.o
+ .debug_macro   0x0000000000000000     0xde75 ./Core/Src/Exercise8.o
+ .debug_macro   0x0000000000000000       0x6d ./Core/Src/Exercise8.o
+ .debug_macro   0x0000000000000000     0x34a2 ./Core/Src/Exercise8.o
+ .debug_macro   0x0000000000000000      0x174 ./Core/Src/Exercise8.o
+ .debug_macro   0x0000000000000000       0x5c ./Core/Src/Exercise8.o
+ .debug_macro   0x0000000000000000      0x5bc ./Core/Src/Exercise8.o
+ .debug_macro   0x0000000000000000      0x1b7 ./Core/Src/Exercise8.o
+ .debug_macro   0x0000000000000000      0x1cb ./Core/Src/Exercise8.o
+ .debug_macro   0x0000000000000000      0x114 ./Core/Src/Exercise8.o
+ .debug_macro   0x0000000000000000      0x1b2 ./Core/Src/Exercise8.o
+ .debug_macro   0x0000000000000000       0x27 ./Core/Src/Exercise8.o
+ .debug_macro   0x0000000000000000      0x12f ./Core/Src/Exercise8.o
+ .debug_macro   0x0000000000000000      0x1bc ./Core/Src/Exercise8.o
+ .debug_macro   0x0000000000000000       0x34 ./Core/Src/Exercise8.o
+ .debug_macro   0x0000000000000000       0x3c ./Core/Src/Exercise8.o
+ .debug_macro   0x0000000000000000       0x57 ./Core/Src/Exercise8.o
+ .debug_macro   0x0000000000000000       0x87 ./Core/Src/Exercise8.o
+ .debug_macro   0x0000000000000000      0x183 ./Core/Src/Exercise8.o
+ .debug_macro   0x0000000000000000      0x140 ./Core/Src/Exercise8.o
+ .debug_macro   0x0000000000000000       0x69 ./Core/Src/Exercise8.o
+ .debug_macro   0x0000000000000000      0x184 ./Core/Src/Exercise8.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise9.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise9.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise9.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise9.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise9.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise9.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise9.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise9.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise9.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise9.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise9.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise9.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise9.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise9.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise9.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise9.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise9.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise9.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise9.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise9.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise9.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise9.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise9.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise9.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise9.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise9.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise9.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise9.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise9.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise9.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise9.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise9.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise9.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise9.o
+ .group         0x0000000000000000        0xc ./Core/Src/Exercise9.o
+ .text          0x0000000000000000        0x0 ./Core/Src/Exercise9.o
+ .data          0x0000000000000000        0x0 ./Core/Src/Exercise9.o
+ .bss           0x0000000000000000        0x0 ./Core/Src/Exercise9.o
+ .data.ex9_counter
+                0x0000000000000000        0x1 ./Core/Src/Exercise9.o
+ .text.clearNumberOnclock
+                0x0000000000000000       0xf8 ./Core/Src/Exercise9.o
+ .text.setAllClock2Test
+                0x0000000000000000       0x98 ./Core/Src/Exercise9.o
+ .text.Exercise9
+                0x0000000000000000       0x60 ./Core/Src/Exercise9.o
+ .bss.ledn.0    0x0000000000000000        0x1 ./Core/Src/Exercise9.o
+ .debug_info    0x0000000000000000      0x206 ./Core/Src/Exercise9.o
+ .debug_abbrev  0x0000000000000000      0x160 ./Core/Src/Exercise9.o
+ .debug_aranges
+                0x0000000000000000       0x30 ./Core/Src/Exercise9.o
+ .debug_rnglists
+                0x0000000000000000       0x21 ./Core/Src/Exercise9.o
+ .debug_macro   0x0000000000000000      0x1a5 ./Core/Src/Exercise9.o
+ .debug_macro   0x0000000000000000      0xa9c ./Core/Src/Exercise9.o
+ .debug_macro   0x0000000000000000      0x20f ./Core/Src/Exercise9.o
+ .debug_macro   0x0000000000000000       0x2e ./Core/Src/Exercise9.o
+ .debug_macro   0x0000000000000000       0x22 ./Core/Src/Exercise9.o
+ .debug_macro   0x0000000000000000       0x22 ./Core/Src/Exercise9.o
+ .debug_macro   0x0000000000000000       0x8e ./Core/Src/Exercise9.o
+ .debug_macro   0x0000000000000000       0x51 ./Core/Src/Exercise9.o
+ .debug_macro   0x0000000000000000      0x103 ./Core/Src/Exercise9.o
+ .debug_macro   0x0000000000000000       0x6a ./Core/Src/Exercise9.o
+ .debug_macro   0x0000000000000000      0x1df ./Core/Src/Exercise9.o
+ .debug_macro   0x0000000000000000       0x1c ./Core/Src/Exercise9.o
+ .debug_macro   0x0000000000000000       0x22 ./Core/Src/Exercise9.o
+ .debug_macro   0x0000000000000000       0xbd ./Core/Src/Exercise9.o
+ .debug_macro   0x0000000000000000      0xd23 ./Core/Src/Exercise9.o
+ .debug_macro   0x0000000000000000     0xde75 ./Core/Src/Exercise9.o
+ .debug_macro   0x0000000000000000       0x6d ./Core/Src/Exercise9.o
+ .debug_macro   0x0000000000000000     0x34a2 ./Core/Src/Exercise9.o
+ .debug_macro   0x0000000000000000      0x174 ./Core/Src/Exercise9.o
+ .debug_macro   0x0000000000000000       0x5c ./Core/Src/Exercise9.o
+ .debug_macro   0x0000000000000000      0x5bc ./Core/Src/Exercise9.o
+ .debug_macro   0x0000000000000000      0x1b7 ./Core/Src/Exercise9.o
+ .debug_macro   0x0000000000000000      0x1cb ./Core/Src/Exercise9.o
+ .debug_macro   0x0000000000000000      0x114 ./Core/Src/Exercise9.o
+ .debug_macro   0x0000000000000000      0x1b2 ./Core/Src/Exercise9.o
+ .debug_macro   0x0000000000000000       0x27 ./Core/Src/Exercise9.o
+ .debug_macro   0x0000000000000000      0x12f ./Core/Src/Exercise9.o
+ .debug_macro   0x0000000000000000      0x1bc ./Core/Src/Exercise9.o
+ .debug_macro   0x0000000000000000       0x34 ./Core/Src/Exercise9.o
+ .debug_macro   0x0000000000000000       0x3c ./Core/Src/Exercise9.o
+ .debug_macro   0x0000000000000000       0x57 ./Core/Src/Exercise9.o
+ .debug_macro   0x0000000000000000       0x87 ./Core/Src/Exercise9.o
+ .debug_macro   0x0000000000000000      0x183 ./Core/Src/Exercise9.o
+ .debug_macro   0x0000000000000000      0x140 ./Core/Src/Exercise9.o
+ .debug_macro   0x0000000000000000       0x69 ./Core/Src/Exercise9.o
+ .debug_macro   0x0000000000000000      0x184 ./Core/Src/Exercise9.o
+ .debug_line    0x0000000000000000      0x729 ./Core/Src/Exercise9.o
+ .debug_str     0x0000000000000000    0x78f56 ./Core/Src/Exercise9.o
+ .comment       0x0000000000000000       0x44 ./Core/Src/Exercise9.o
+ .debug_frame   0x0000000000000000       0x6c ./Core/Src/Exercise9.o
+ .ARM.attributes
+                0x0000000000000000       0x2d ./Core/Src/Exercise9.o
+ .group         0x0000000000000000        0xc ./Core/Src/main.o
  .group         0x0000000000000000        0xc ./Core/Src/main.o
  .group         0x0000000000000000        0xc ./Core/Src/main.o
  .group         0x0000000000000000        0xc ./Core/Src/main.o
@@ -565,7 +1053,7 @@ Discarded input sections
  .debug_macro   0x0000000000000000      0x183 ./Core/Src/main.o
  .debug_macro   0x0000000000000000      0x140 ./Core/Src/main.o
  .debug_macro   0x0000000000000000       0x69 ./Core/Src/main.o
- .debug_macro   0x0000000000000000       0xf4 ./Core/Src/main.o
+ .debug_macro   0x0000000000000000      0x184 ./Core/Src/main.o
  .debug_macro   0x0000000000000000       0x10 ./Core/Src/main.o
  .debug_macro   0x0000000000000000       0x22 ./Core/Src/main.o
  .group         0x0000000000000000        0xc ./Core/Src/stm32f1xx_hal_msp.o
@@ -640,7 +1128,7 @@ Discarded input sections
  .debug_macro   0x0000000000000000      0x183 ./Core/Src/stm32f1xx_hal_msp.o
  .debug_macro   0x0000000000000000      0x140 ./Core/Src/stm32f1xx_hal_msp.o
  .debug_macro   0x0000000000000000       0x69 ./Core/Src/stm32f1xx_hal_msp.o
- .debug_macro   0x0000000000000000       0xf4 ./Core/Src/stm32f1xx_hal_msp.o
+ .debug_macro   0x0000000000000000      0x184 ./Core/Src/stm32f1xx_hal_msp.o
  .group         0x0000000000000000        0xc ./Core/Src/stm32f1xx_it.o
  .group         0x0000000000000000        0xc ./Core/Src/stm32f1xx_it.o
  .group         0x0000000000000000        0xc ./Core/Src/stm32f1xx_it.o
@@ -713,7 +1201,7 @@ Discarded input sections
  .debug_macro   0x0000000000000000      0x183 ./Core/Src/stm32f1xx_it.o
  .debug_macro   0x0000000000000000      0x140 ./Core/Src/stm32f1xx_it.o
  .debug_macro   0x0000000000000000       0x69 ./Core/Src/stm32f1xx_it.o
- .debug_macro   0x0000000000000000       0xf4 ./Core/Src/stm32f1xx_it.o
+ .debug_macro   0x0000000000000000      0x184 ./Core/Src/stm32f1xx_it.o
  .group         0x0000000000000000        0xc ./Core/Src/syscalls.o
  .group         0x0000000000000000        0xc ./Core/Src/syscalls.o
  .group         0x0000000000000000        0xc ./Core/Src/syscalls.o
@@ -2373,10 +2861,15 @@ LOAD D:/STM32Cube/STM32CubeIDE_1.14.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.
 LOAD D:/STM32Cube/STM32CubeIDE_1.14.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.11.3.rel1.win32_1.1.100.202309141235/tools/bin/../lib/gcc/arm-none-eabi/11.3.1/thumb/v7-m/nofp/crtbegin.o
 LOAD D:/STM32Cube/STM32CubeIDE_1.14.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.11.3.rel1.win32_1.1.100.202309141235/tools/bin/../lib/gcc/arm-none-eabi/11.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/crt0.o
 LOAD ./Core/Src/Exercise1.o
+LOAD ./Core/Src/Exercise10.o
 LOAD ./Core/Src/Exercise2.o
 LOAD ./Core/Src/Exercise3.o
 LOAD ./Core/Src/Exercise4.o
 LOAD ./Core/Src/Exercise5.o
+LOAD ./Core/Src/Exercise6.o
+LOAD ./Core/Src/Exercise7.o
+LOAD ./Core/Src/Exercise8.o
+LOAD ./Core/Src/Exercise9.o
 LOAD ./Core/Src/main.o
 LOAD ./Core/Src/stm32f1xx_hal_msp.o
 LOAD ./Core/Src/stm32f1xx_it.o
@@ -2426,320 +2919,301 @@ LOAD D:/STM32Cube/STM32CubeIDE_1.14.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.
                 0x0000000008000000                g_pfnVectors
                 0x000000000800010c                . = ALIGN (0x4)
 
-.text           0x000000000800010c     0x15b8
+.text           0x000000000800010c     0x12ec
                 0x000000000800010c                . = ALIGN (0x4)
  *(.text)
  .text          0x000000000800010c       0x40 D:/STM32Cube/STM32CubeIDE_1.14.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.11.3.rel1.win32_1.1.100.202309141235/tools/bin/../lib/gcc/arm-none-eabi/11.3.1/thumb/v7-m/nofp/crtbegin.o
  *(.text*)
- .text.idle     0x000000000800014c       0x50 ./Core/Src/Exercise3.o
-                0x000000000800014c                idle
- .text.road1_yellow
-                0x000000000800019c       0x50 ./Core/Src/Exercise3.o
-                0x000000000800019c                road1_yellow
- .text.road1_green
-                0x00000000080001ec       0x50 ./Core/Src/Exercise3.o
-                0x00000000080001ec                road1_green
- .text.road2_yellow
-                0x000000000800023c       0x50 ./Core/Src/Exercise3.o
-                0x000000000800023c                road2_yellow
- .text.road2_green
-                0x000000000800028c       0x50 ./Core/Src/Exercise3.o
-                0x000000000800028c                road2_green
- .text.display7SEG
-                0x00000000080002dc       0xcc ./Core/Src/Exercise4.o
-                0x00000000080002dc                display7SEG
- .text.display7SEG_1
-                0x00000000080003a8       0xd8 ./Core/Src/Exercise4.o
-                0x00000000080003a8                display7SEG_1
- .text.Exercise5
-                0x0000000008000480      0x1e4 ./Core/Src/Exercise5.o
-                0x0000000008000480                Exercise5
- .text.main     0x0000000008000664       0x1e ./Core/Src/main.o
-                0x0000000008000664                main
+ .text.Exercise10
+                0x000000000800014c       0xbc ./Core/Src/Exercise10.o
+                0x000000000800014c                Exercise10
+ .text.clearAllClock
+                0x0000000008000208       0x98 ./Core/Src/Exercise7.o
+                0x0000000008000208                clearAllClock
+ .text.setNumberOnclock
+                0x00000000080002a0       0xf8 ./Core/Src/Exercise8.o
+                0x00000000080002a0                setNumberOnclock
+ .text.main     0x0000000008000398       0x1c ./Core/Src/main.o
+                0x0000000008000398                main
  .text.SystemClock_Config
-                0x0000000008000682       0x76 ./Core/Src/main.o
-                0x0000000008000682                SystemClock_Config
+                0x00000000080003b4       0x76 ./Core/Src/main.o
+                0x00000000080003b4                SystemClock_Config
+ *fill*         0x000000000800042a        0x2 
  .text.MX_GPIO_Init
-                0x00000000080006f8       0xac ./Core/Src/main.o
+                0x000000000800042c       0xac ./Core/Src/main.o
  .text.Error_Handler
-                0x00000000080007a4        0xa ./Core/Src/main.o
-                0x00000000080007a4                Error_Handler
- *fill*         0x00000000080007ae        0x2 
+                0x00000000080004d8        0xa ./Core/Src/main.o
+                0x00000000080004d8                Error_Handler
+ *fill*         0x00000000080004e2        0x2 
  .text.HAL_MspInit
-                0x00000000080007b0       0x44 ./Core/Src/stm32f1xx_hal_msp.o
-                0x00000000080007b0                HAL_MspInit
+                0x00000000080004e4       0x44 ./Core/Src/stm32f1xx_hal_msp.o
+                0x00000000080004e4                HAL_MspInit
  .text.NMI_Handler
-                0x00000000080007f4        0x6 ./Core/Src/stm32f1xx_it.o
-                0x00000000080007f4                NMI_Handler
+                0x0000000008000528        0x6 ./Core/Src/stm32f1xx_it.o
+                0x0000000008000528                NMI_Handler
  .text.HardFault_Handler
-                0x00000000080007fa        0x6 ./Core/Src/stm32f1xx_it.o
-                0x00000000080007fa                HardFault_Handler
+                0x000000000800052e        0x6 ./Core/Src/stm32f1xx_it.o
+                0x000000000800052e                HardFault_Handler
  .text.MemManage_Handler
-                0x0000000008000800        0x6 ./Core/Src/stm32f1xx_it.o
-                0x0000000008000800                MemManage_Handler
+                0x0000000008000534        0x6 ./Core/Src/stm32f1xx_it.o
+                0x0000000008000534                MemManage_Handler
  .text.BusFault_Handler
-                0x0000000008000806        0x6 ./Core/Src/stm32f1xx_it.o
-                0x0000000008000806                BusFault_Handler
+                0x000000000800053a        0x6 ./Core/Src/stm32f1xx_it.o
+                0x000000000800053a                BusFault_Handler
  .text.UsageFault_Handler
-                0x000000000800080c        0x6 ./Core/Src/stm32f1xx_it.o
-                0x000000000800080c                UsageFault_Handler
+                0x0000000008000540        0x6 ./Core/Src/stm32f1xx_it.o
+                0x0000000008000540                UsageFault_Handler
  .text.SVC_Handler
-                0x0000000008000812        0xc ./Core/Src/stm32f1xx_it.o
-                0x0000000008000812                SVC_Handler
+                0x0000000008000546        0xc ./Core/Src/stm32f1xx_it.o
+                0x0000000008000546                SVC_Handler
  .text.DebugMon_Handler
-                0x000000000800081e        0xc ./Core/Src/stm32f1xx_it.o
-                0x000000000800081e                DebugMon_Handler
+                0x0000000008000552        0xc ./Core/Src/stm32f1xx_it.o
+                0x0000000008000552                DebugMon_Handler
  .text.PendSV_Handler
-                0x000000000800082a        0xc ./Core/Src/stm32f1xx_it.o
-                0x000000000800082a                PendSV_Handler
+                0x000000000800055e        0xc ./Core/Src/stm32f1xx_it.o
+                0x000000000800055e                PendSV_Handler
  .text.SysTick_Handler
-                0x0000000008000836        0xc ./Core/Src/stm32f1xx_it.o
-                0x0000000008000836                SysTick_Handler
+                0x000000000800056a        0xc ./Core/Src/stm32f1xx_it.o
+                0x000000000800056a                SysTick_Handler
  .text.SystemInit
-                0x0000000008000842        0xc ./Core/Src/system_stm32f1xx.o
-                0x0000000008000842                SystemInit
- *fill*         0x000000000800084e        0x2 
+                0x0000000008000576        0xc ./Core/Src/system_stm32f1xx.o
+                0x0000000008000576                SystemInit
+ *fill*         0x0000000008000582        0x2 
  .text.Reset_Handler
-                0x0000000008000850       0x48 ./Core/Startup/startup_stm32f103c6ux.o
-                0x0000000008000850                Reset_Handler
+                0x0000000008000584       0x48 ./Core/Startup/startup_stm32f103c6ux.o
+                0x0000000008000584                Reset_Handler
  .text.Default_Handler
-                0x0000000008000898        0x2 ./Core/Startup/startup_stm32f103c6ux.o
-                0x0000000008000898                RTC_Alarm_IRQHandler
-                0x0000000008000898                EXTI2_IRQHandler
-                0x0000000008000898                TIM1_CC_IRQHandler
-                0x0000000008000898                PVD_IRQHandler
-                0x0000000008000898                EXTI3_IRQHandler
-                0x0000000008000898                EXTI0_IRQHandler
-                0x0000000008000898                ADC1_2_IRQHandler
-                0x0000000008000898                SPI1_IRQHandler
-                0x0000000008000898                TAMPER_IRQHandler
-                0x0000000008000898                DMA1_Channel4_IRQHandler
-                0x0000000008000898                RTC_IRQHandler
-                0x0000000008000898                DMA1_Channel7_IRQHandler
-                0x0000000008000898                CAN1_RX1_IRQHandler
-                0x0000000008000898                I2C1_EV_IRQHandler
-                0x0000000008000898                DMA1_Channel6_IRQHandler
-                0x0000000008000898                TIM3_IRQHandler
-                0x0000000008000898                RCC_IRQHandler
-                0x0000000008000898                TIM1_TRG_COM_IRQHandler
-                0x0000000008000898                DMA1_Channel1_IRQHandler
-                0x0000000008000898                Default_Handler
-                0x0000000008000898                EXTI15_10_IRQHandler
-                0x0000000008000898                EXTI9_5_IRQHandler
-                0x0000000008000898                DMA1_Channel5_IRQHandler
-                0x0000000008000898                EXTI4_IRQHandler
-                0x0000000008000898                USB_LP_CAN1_RX0_IRQHandler
-                0x0000000008000898                USB_HP_CAN1_TX_IRQHandler
-                0x0000000008000898                DMA1_Channel3_IRQHandler
-                0x0000000008000898                TIM1_UP_IRQHandler
-                0x0000000008000898                WWDG_IRQHandler
-                0x0000000008000898                TIM2_IRQHandler
-                0x0000000008000898                TIM1_BRK_IRQHandler
-                0x0000000008000898                EXTI1_IRQHandler
-                0x0000000008000898                USART2_IRQHandler
-                0x0000000008000898                DMA1_Channel2_IRQHandler
-                0x0000000008000898                CAN1_SCE_IRQHandler
-                0x0000000008000898                FLASH_IRQHandler
-                0x0000000008000898                USART1_IRQHandler
-                0x0000000008000898                I2C1_ER_IRQHandler
-                0x0000000008000898                USBWakeUp_IRQHandler
- *fill*         0x000000000800089a        0x2 
+                0x00000000080005cc        0x2 ./Core/Startup/startup_stm32f103c6ux.o
+                0x00000000080005cc                RTC_Alarm_IRQHandler
+                0x00000000080005cc                EXTI2_IRQHandler
+                0x00000000080005cc                TIM1_CC_IRQHandler
+                0x00000000080005cc                PVD_IRQHandler
+                0x00000000080005cc                EXTI3_IRQHandler
+                0x00000000080005cc                EXTI0_IRQHandler
+                0x00000000080005cc                ADC1_2_IRQHandler
+                0x00000000080005cc                SPI1_IRQHandler
+                0x00000000080005cc                TAMPER_IRQHandler
+                0x00000000080005cc                DMA1_Channel4_IRQHandler
+                0x00000000080005cc                RTC_IRQHandler
+                0x00000000080005cc                DMA1_Channel7_IRQHandler
+                0x00000000080005cc                CAN1_RX1_IRQHandler
+                0x00000000080005cc                I2C1_EV_IRQHandler
+                0x00000000080005cc                DMA1_Channel6_IRQHandler
+                0x00000000080005cc                TIM3_IRQHandler
+                0x00000000080005cc                RCC_IRQHandler
+                0x00000000080005cc                TIM1_TRG_COM_IRQHandler
+                0x00000000080005cc                DMA1_Channel1_IRQHandler
+                0x00000000080005cc                Default_Handler
+                0x00000000080005cc                EXTI15_10_IRQHandler
+                0x00000000080005cc                EXTI9_5_IRQHandler
+                0x00000000080005cc                DMA1_Channel5_IRQHandler
+                0x00000000080005cc                EXTI4_IRQHandler
+                0x00000000080005cc                USB_LP_CAN1_RX0_IRQHandler
+                0x00000000080005cc                USB_HP_CAN1_TX_IRQHandler
+                0x00000000080005cc                DMA1_Channel3_IRQHandler
+                0x00000000080005cc                TIM1_UP_IRQHandler
+                0x00000000080005cc                WWDG_IRQHandler
+                0x00000000080005cc                TIM2_IRQHandler
+                0x00000000080005cc                TIM1_BRK_IRQHandler
+                0x00000000080005cc                EXTI1_IRQHandler
+                0x00000000080005cc                USART2_IRQHandler
+                0x00000000080005cc                DMA1_Channel2_IRQHandler
+                0x00000000080005cc                CAN1_SCE_IRQHandler
+                0x00000000080005cc                FLASH_IRQHandler
+                0x00000000080005cc                USART1_IRQHandler
+                0x00000000080005cc                I2C1_ER_IRQHandler
+                0x00000000080005cc                USBWakeUp_IRQHandler
+ *fill*         0x00000000080005ce        0x2 
  .text.HAL_Init
-                0x000000000800089c       0x2c ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.o
-                0x000000000800089c                HAL_Init
+                0x00000000080005d0       0x2c ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.o
+                0x00000000080005d0                HAL_Init
  .text.HAL_InitTick
-                0x00000000080008c8       0x60 ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.o
-                0x00000000080008c8                HAL_InitTick
+                0x00000000080005fc       0x60 ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.o
+                0x00000000080005fc                HAL_InitTick
  .text.HAL_IncTick
-                0x0000000008000928       0x24 ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.o
-                0x0000000008000928                HAL_IncTick
+                0x000000000800065c       0x24 ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.o
+                0x000000000800065c                HAL_IncTick
  .text.HAL_GetTick
-                0x000000000800094c       0x14 ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.o
-                0x000000000800094c                HAL_GetTick
+                0x0000000008000680       0x14 ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.o
+                0x0000000008000680                HAL_GetTick
  .text.HAL_Delay
-                0x0000000008000960       0x48 ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.o
-                0x0000000008000960                HAL_Delay
+                0x0000000008000694       0x48 ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.o
+                0x0000000008000694                HAL_Delay
  .text.__NVIC_SetPriorityGrouping
-                0x00000000080009a8       0x48 ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.o
+                0x00000000080006dc       0x48 ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.o
  .text.__NVIC_GetPriorityGrouping
-                0x00000000080009f0       0x1c ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.o
+                0x0000000008000724       0x1c ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.o
  .text.__NVIC_SetPriority
-                0x0000000008000a0c       0x54 ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.o
+                0x0000000008000740       0x54 ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.o
  .text.NVIC_EncodePriority
-                0x0000000008000a60       0x64 ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.o
+                0x0000000008000794       0x64 ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.o
  .text.SysTick_Config
-                0x0000000008000ac4       0x44 ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.o
+                0x00000000080007f8       0x44 ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.o
  .text.HAL_NVIC_SetPriorityGrouping
-                0x0000000008000b08       0x16 ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.o
-                0x0000000008000b08                HAL_NVIC_SetPriorityGrouping
+                0x000000000800083c       0x16 ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.o
+                0x000000000800083c                HAL_NVIC_SetPriorityGrouping
  .text.HAL_NVIC_SetPriority
-                0x0000000008000b1e       0x38 ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.o
-                0x0000000008000b1e                HAL_NVIC_SetPriority
+                0x0000000008000852       0x38 ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.o
+                0x0000000008000852                HAL_NVIC_SetPriority
  .text.HAL_SYSTICK_Config
-                0x0000000008000b56       0x18 ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.o
-                0x0000000008000b56                HAL_SYSTICK_Config
- *fill*         0x0000000008000b6e        0x2 
+                0x000000000800088a       0x18 ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.o
+                0x000000000800088a                HAL_SYSTICK_Config
+ *fill*         0x00000000080008a2        0x2 
  .text.HAL_GPIO_Init
-                0x0000000008000b70      0x2f8 ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio.o
-                0x0000000008000b70                HAL_GPIO_Init
+                0x00000000080008a4      0x2f8 ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio.o
+                0x00000000080008a4                HAL_GPIO_Init
  .text.HAL_GPIO_WritePin
-                0x0000000008000e68       0x30 ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio.o
-                0x0000000008000e68                HAL_GPIO_WritePin
+                0x0000000008000b9c       0x30 ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio.o
+                0x0000000008000b9c                HAL_GPIO_WritePin
  .text.HAL_RCC_OscConfig
-                0x0000000008000e98      0x504 ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.o
-                0x0000000008000e98                HAL_RCC_OscConfig
+                0x0000000008000bcc      0x504 ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.o
+                0x0000000008000bcc                HAL_RCC_OscConfig
  .text.HAL_RCC_ClockConfig
-                0x000000000800139c      0x1d4 ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.o
-                0x000000000800139c                HAL_RCC_ClockConfig
+                0x00000000080010d0      0x1d4 ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.o
+                0x00000000080010d0                HAL_RCC_ClockConfig
  .text.HAL_RCC_GetSysClockFreq
-                0x0000000008001570       0xa8 ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.o
-                0x0000000008001570                HAL_RCC_GetSysClockFreq
+                0x00000000080012a4       0xa8 ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.o
+                0x00000000080012a4                HAL_RCC_GetSysClockFreq
  .text.RCC_Delay
-                0x0000000008001618       0x3c ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.o
- .text.memset   0x0000000008001654       0x10 D:/STM32Cube/STM32CubeIDE_1.14.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.11.3.rel1.win32_1.1.100.202309141235/tools/bin/../lib/gcc/arm-none-eabi/11.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-memset.o)
-                0x0000000008001654                memset
+                0x000000000800134c       0x3c ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.o
+ .text.memset   0x0000000008001388       0x10 D:/STM32Cube/STM32CubeIDE_1.14.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.11.3.rel1.win32_1.1.100.202309141235/tools/bin/../lib/gcc/arm-none-eabi/11.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-memset.o)
+                0x0000000008001388                memset
  .text.__libc_init_array
-                0x0000000008001664       0x48 D:/STM32Cube/STM32CubeIDE_1.14.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.11.3.rel1.win32_1.1.100.202309141235/tools/bin/../lib/gcc/arm-none-eabi/11.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-init.o)
-                0x0000000008001664                __libc_init_array
+                0x0000000008001398       0x48 D:/STM32Cube/STM32CubeIDE_1.14.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.11.3.rel1.win32_1.1.100.202309141235/tools/bin/../lib/gcc/arm-none-eabi/11.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-init.o)
+                0x0000000008001398                __libc_init_array
  *(.glue_7)
- .glue_7        0x00000000080016ac        0x0 linker stubs
+ .glue_7        0x00000000080013e0        0x0 linker stubs
  *(.glue_7t)
- .glue_7t       0x00000000080016ac        0x0 linker stubs
+ .glue_7t       0x00000000080013e0        0x0 linker stubs
  *(.eh_frame)
- .eh_frame      0x00000000080016ac        0x0 D:/STM32Cube/STM32CubeIDE_1.14.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.11.3.rel1.win32_1.1.100.202309141235/tools/bin/../lib/gcc/arm-none-eabi/11.3.1/thumb/v7-m/nofp/crtbegin.o
+ .eh_frame      0x00000000080013e0        0x0 D:/STM32Cube/STM32CubeIDE_1.14.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.11.3.rel1.win32_1.1.100.202309141235/tools/bin/../lib/gcc/arm-none-eabi/11.3.1/thumb/v7-m/nofp/crtbegin.o
  *(.init)
- .init          0x00000000080016ac        0x4 D:/STM32Cube/STM32CubeIDE_1.14.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.11.3.rel1.win32_1.1.100.202309141235/tools/bin/../lib/gcc/arm-none-eabi/11.3.1/thumb/v7-m/nofp/crti.o
-                0x00000000080016ac                _init
- .init          0x00000000080016b0        0x8 D:/STM32Cube/STM32CubeIDE_1.14.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.11.3.rel1.win32_1.1.100.202309141235/tools/bin/../lib/gcc/arm-none-eabi/11.3.1/thumb/v7-m/nofp/crtn.o
+ .init          0x00000000080013e0        0x4 D:/STM32Cube/STM32CubeIDE_1.14.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.11.3.rel1.win32_1.1.100.202309141235/tools/bin/../lib/gcc/arm-none-eabi/11.3.1/thumb/v7-m/nofp/crti.o
+                0x00000000080013e0                _init
+ .init          0x00000000080013e4        0x8 D:/STM32Cube/STM32CubeIDE_1.14.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.11.3.rel1.win32_1.1.100.202309141235/tools/bin/../lib/gcc/arm-none-eabi/11.3.1/thumb/v7-m/nofp/crtn.o
  *(.fini)
- .fini          0x00000000080016b8        0x4 D:/STM32Cube/STM32CubeIDE_1.14.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.11.3.rel1.win32_1.1.100.202309141235/tools/bin/../lib/gcc/arm-none-eabi/11.3.1/thumb/v7-m/nofp/crti.o
-                0x00000000080016b8                _fini
- .fini          0x00000000080016bc        0x8 D:/STM32Cube/STM32CubeIDE_1.14.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.11.3.rel1.win32_1.1.100.202309141235/tools/bin/../lib/gcc/arm-none-eabi/11.3.1/thumb/v7-m/nofp/crtn.o
-                0x00000000080016c4                . = ALIGN (0x4)
-                0x00000000080016c4                _etext = .
+ .fini          0x00000000080013ec        0x4 D:/STM32Cube/STM32CubeIDE_1.14.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.11.3.rel1.win32_1.1.100.202309141235/tools/bin/../lib/gcc/arm-none-eabi/11.3.1/thumb/v7-m/nofp/crti.o
+                0x00000000080013ec                _fini
+ .fini          0x00000000080013f0        0x8 D:/STM32Cube/STM32CubeIDE_1.14.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.11.3.rel1.win32_1.1.100.202309141235/tools/bin/../lib/gcc/arm-none-eabi/11.3.1/thumb/v7-m/nofp/crtn.o
+                0x00000000080013f8                . = ALIGN (0x4)
+                0x00000000080013f8                _etext = .
 
-.vfp11_veneer   0x00000000080016c4        0x0
- .vfp11_veneer  0x00000000080016c4        0x0 linker stubs
+.vfp11_veneer   0x00000000080013f8        0x0
+ .vfp11_veneer  0x00000000080013f8        0x0 linker stubs
 
-.v4_bx          0x00000000080016c4        0x0
- .v4_bx         0x00000000080016c4        0x0 linker stubs
+.v4_bx          0x00000000080013f8        0x0
+ .v4_bx         0x00000000080013f8        0x0 linker stubs
 
-.iplt           0x00000000080016c4        0x0
- .iplt          0x00000000080016c4        0x0 D:/STM32Cube/STM32CubeIDE_1.14.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.11.3.rel1.win32_1.1.100.202309141235/tools/bin/../lib/gcc/arm-none-eabi/11.3.1/thumb/v7-m/nofp/crtbegin.o
+.iplt           0x00000000080013f8        0x0
+ .iplt          0x00000000080013f8        0x0 D:/STM32Cube/STM32CubeIDE_1.14.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.11.3.rel1.win32_1.1.100.202309141235/tools/bin/../lib/gcc/arm-none-eabi/11.3.1/thumb/v7-m/nofp/crtbegin.o
 
-.rodata         0x00000000080016c4       0x30
-                0x00000000080016c4                . = ALIGN (0x4)
+.rodata         0x00000000080013f8       0x24
+                0x00000000080013f8                . = ALIGN (0x4)
  *(.rodata)
  *(.rodata*)
- .rodata.SEG7_MAT
-                0x00000000080016c4        0xa ./Core/Src/Exercise4.o
-                0x00000000080016c4                SEG7_MAT
- *fill*         0x00000000080016ce        0x2 
  .rodata.AHBPrescTable
-                0x00000000080016d0       0x10 ./Core/Src/system_stm32f1xx.o
-                0x00000000080016d0                AHBPrescTable
+                0x00000000080013f8       0x10 ./Core/Src/system_stm32f1xx.o
+                0x00000000080013f8                AHBPrescTable
  .rodata.aPLLMULFactorTable.1
-                0x00000000080016e0       0x10 ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.o
+                0x0000000008001408       0x10 ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.o
  .rodata.aPredivFactorTable.0
-                0x00000000080016f0        0x2 ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.o
-                0x00000000080016f4                . = ALIGN (0x4)
- *fill*         0x00000000080016f2        0x2 
+                0x0000000008001418        0x2 ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.o
+                0x000000000800141c                . = ALIGN (0x4)
+ *fill*         0x000000000800141a        0x2 
 
-.rel.dyn        0x00000000080016f4        0x0
- .rel.iplt      0x00000000080016f4        0x0 D:/STM32Cube/STM32CubeIDE_1.14.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.11.3.rel1.win32_1.1.100.202309141235/tools/bin/../lib/gcc/arm-none-eabi/11.3.1/thumb/v7-m/nofp/crtbegin.o
+.rel.dyn        0x000000000800141c        0x0
+ .rel.iplt      0x000000000800141c        0x0 D:/STM32Cube/STM32CubeIDE_1.14.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.11.3.rel1.win32_1.1.100.202309141235/tools/bin/../lib/gcc/arm-none-eabi/11.3.1/thumb/v7-m/nofp/crtbegin.o
 
-.ARM.extab      0x00000000080016f4        0x0
-                0x00000000080016f4                . = ALIGN (0x4)
+.ARM.extab      0x000000000800141c        0x0
+                0x000000000800141c                . = ALIGN (0x4)
  *(.ARM.extab* .gnu.linkonce.armextab.*)
-                0x00000000080016f4                . = ALIGN (0x4)
+                0x000000000800141c                . = ALIGN (0x4)
 
-.ARM            0x00000000080016f4        0x0
-                0x00000000080016f4                . = ALIGN (0x4)
-                0x00000000080016f4                __exidx_start = .
+.ARM            0x000000000800141c        0x0
+                0x000000000800141c                . = ALIGN (0x4)
+                0x000000000800141c                __exidx_start = .
  *(.ARM.exidx*)
-                0x00000000080016f4                __exidx_end = .
-                0x00000000080016f4                . = ALIGN (0x4)
+                0x000000000800141c                __exidx_end = .
+                0x000000000800141c                . = ALIGN (0x4)
 
-.preinit_array  0x00000000080016f4        0x0
-                0x00000000080016f4                . = ALIGN (0x4)
-                0x00000000080016f4                PROVIDE (__preinit_array_start = .)
+.preinit_array  0x000000000800141c        0x0
+                0x000000000800141c                . = ALIGN (0x4)
+                0x000000000800141c                PROVIDE (__preinit_array_start = .)
  *(.preinit_array*)
-                0x00000000080016f4                PROVIDE (__preinit_array_end = .)
-                0x00000000080016f4                . = ALIGN (0x4)
+                0x000000000800141c                PROVIDE (__preinit_array_end = .)
+                0x000000000800141c                . = ALIGN (0x4)
 
-.init_array     0x00000000080016f4        0x4
-                0x00000000080016f4                . = ALIGN (0x4)
-                0x00000000080016f4                PROVIDE (__init_array_start = .)
+.init_array     0x000000000800141c        0x4
+                0x000000000800141c                . = ALIGN (0x4)
+                0x000000000800141c                PROVIDE (__init_array_start = .)
  *(SORT_BY_NAME(.init_array.*))
  *(.init_array*)
- .init_array    0x00000000080016f4        0x4 D:/STM32Cube/STM32CubeIDE_1.14.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.11.3.rel1.win32_1.1.100.202309141235/tools/bin/../lib/gcc/arm-none-eabi/11.3.1/thumb/v7-m/nofp/crtbegin.o
-                0x00000000080016f8                PROVIDE (__init_array_end = .)
-                0x00000000080016f8                . = ALIGN (0x4)
+ .init_array    0x000000000800141c        0x4 D:/STM32Cube/STM32CubeIDE_1.14.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.11.3.rel1.win32_1.1.100.202309141235/tools/bin/../lib/gcc/arm-none-eabi/11.3.1/thumb/v7-m/nofp/crtbegin.o
+                0x0000000008001420                PROVIDE (__init_array_end = .)
+                0x0000000008001420                . = ALIGN (0x4)
 
-.fini_array     0x00000000080016f8        0x4
-                0x00000000080016f8                . = ALIGN (0x4)
+.fini_array     0x0000000008001420        0x4
+                0x0000000008001420                . = ALIGN (0x4)
                 [!provide]                        PROVIDE (__fini_array_start = .)
  *(SORT_BY_NAME(.fini_array.*))
  *(.fini_array*)
- .fini_array    0x00000000080016f8        0x4 D:/STM32Cube/STM32CubeIDE_1.14.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.11.3.rel1.win32_1.1.100.202309141235/tools/bin/../lib/gcc/arm-none-eabi/11.3.1/thumb/v7-m/nofp/crtbegin.o
+ .fini_array    0x0000000008001420        0x4 D:/STM32Cube/STM32CubeIDE_1.14.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.11.3.rel1.win32_1.1.100.202309141235/tools/bin/../lib/gcc/arm-none-eabi/11.3.1/thumb/v7-m/nofp/crtbegin.o
                 [!provide]                        PROVIDE (__fini_array_end = .)
-                0x00000000080016fc                . = ALIGN (0x4)
-                0x00000000080016fc                _sidata = LOADADDR (.data)
+                0x0000000008001424                . = ALIGN (0x4)
+                0x0000000008001424                _sidata = LOADADDR (.data)
 
-.data           0x0000000020000000       0x14 load address 0x00000000080016fc
+.data           0x0000000020000000       0x10 load address 0x0000000008001424
                 0x0000000020000000                . = ALIGN (0x4)
                 0x0000000020000000                _sdata = .
  *(.data)
  *(.data*)
- .data.yellow_time
-                0x0000000020000000        0x2 ./Core/Src/Exercise3.o
-                0x0000000020000000                yellow_time
- .data.green_time
-                0x0000000020000002        0x2 ./Core/Src/Exercise3.o
-                0x0000000020000002                green_time
- .data.ex5_counter
-                0x0000000020000004        0x1 ./Core/Src/Exercise5.o
-                0x0000000020000004                ex5_counter
- *fill*         0x0000000020000005        0x3 
+ .data.ex10_counter
+                0x0000000020000000        0x1 ./Core/Src/Exercise10.o
+                0x0000000020000000                ex10_counter
+ *fill*         0x0000000020000001        0x3 
  .data.SystemCoreClock
-                0x0000000020000008        0x4 ./Core/Src/system_stm32f1xx.o
-                0x0000000020000008                SystemCoreClock
+                0x0000000020000004        0x4 ./Core/Src/system_stm32f1xx.o
+                0x0000000020000004                SystemCoreClock
  .data.uwTickPrio
-                0x000000002000000c        0x4 ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.o
-                0x000000002000000c                uwTickPrio
+                0x0000000020000008        0x4 ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.o
+                0x0000000020000008                uwTickPrio
  .data.uwTickFreq
-                0x0000000020000010        0x1 ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.o
-                0x0000000020000010                uwTickFreq
+                0x000000002000000c        0x1 ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.o
+                0x000000002000000c                uwTickFreq
  *(.RamFunc)
  *(.RamFunc*)
-                0x0000000020000014                . = ALIGN (0x4)
- *fill*         0x0000000020000011        0x3 
-                0x0000000020000014                _edata = .
+                0x0000000020000010                . = ALIGN (0x4)
+ *fill*         0x000000002000000d        0x3 
+                0x0000000020000010                _edata = .
 
-.igot.plt       0x0000000020000014        0x0 load address 0x0000000008001710
- .igot.plt      0x0000000020000014        0x0 D:/STM32Cube/STM32CubeIDE_1.14.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.11.3.rel1.win32_1.1.100.202309141235/tools/bin/../lib/gcc/arm-none-eabi/11.3.1/thumb/v7-m/nofp/crtbegin.o
-                0x0000000020000014                . = ALIGN (0x4)
+.igot.plt       0x0000000020000010        0x0 load address 0x0000000008001434
+ .igot.plt      0x0000000020000010        0x0 D:/STM32Cube/STM32CubeIDE_1.14.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.11.3.rel1.win32_1.1.100.202309141235/tools/bin/../lib/gcc/arm-none-eabi/11.3.1/thumb/v7-m/nofp/crtbegin.o
+                0x0000000020000010                . = ALIGN (0x4)
 
-.bss            0x0000000020000014       0x24 load address 0x0000000008001710
-                0x0000000020000014                _sbss = .
-                0x0000000020000014                __bss_start__ = _sbss
+.bss            0x0000000020000010       0x24 load address 0x0000000008001434
+                0x0000000020000010                _sbss = .
+                0x0000000020000010                __bss_start__ = _sbss
  *(.bss)
- .bss           0x0000000020000014       0x1c D:/STM32Cube/STM32CubeIDE_1.14.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.11.3.rel1.win32_1.1.100.202309141235/tools/bin/../lib/gcc/arm-none-eabi/11.3.1/thumb/v7-m/nofp/crtbegin.o
+ .bss           0x0000000020000010       0x1c D:/STM32Cube/STM32CubeIDE_1.14.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.11.3.rel1.win32_1.1.100.202309141235/tools/bin/../lib/gcc/arm-none-eabi/11.3.1/thumb/v7-m/nofp/crtbegin.o
  *(.bss*)
- .bss.ex5_light_status
-                0x0000000020000030        0x1 ./Core/Src/Exercise5.o
-                0x0000000020000030                ex5_light_status
- *fill*         0x0000000020000031        0x3 
- .bss.uwTick    0x0000000020000034        0x4 ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.o
-                0x0000000020000034                uwTick
+ .bss.hour      0x000000002000002c        0x1 ./Core/Src/Exercise10.o
+                0x000000002000002c                hour
+ .bss.minute    0x000000002000002d        0x1 ./Core/Src/Exercise10.o
+                0x000000002000002d                minute
+ .bss.second    0x000000002000002e        0x1 ./Core/Src/Exercise10.o
+                0x000000002000002e                second
+ *fill*         0x000000002000002f        0x1 
+ .bss.uwTick    0x0000000020000030        0x4 ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.o
+                0x0000000020000030                uwTick
  *(COMMON)
-                0x0000000020000038                . = ALIGN (0x4)
-                0x0000000020000038                _ebss = .
-                0x0000000020000038                __bss_end__ = _ebss
+                0x0000000020000034                . = ALIGN (0x4)
+                0x0000000020000034                _ebss = .
+                0x0000000020000034                __bss_end__ = _ebss
 
 ._user_heap_stack
-                0x0000000020000038      0x600 load address 0x0000000008001710
+                0x0000000020000034      0x604 load address 0x0000000008001434
                 0x0000000020000038                . = ALIGN (0x8)
+ *fill*         0x0000000020000034        0x4 
                 [!provide]                        PROVIDE (end = .)
                 0x0000000020000038                PROVIDE (_end = .)
                 0x0000000020000238                . = (. + _Min_Heap_Size)
@@ -2761,11 +3235,11 @@ LOAD D:/STM32Cube/STM32CubeIDE_1.14.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.
  .ARM.attributes
                 0x000000000000001d       0x2d D:/STM32Cube/STM32CubeIDE_1.14.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.11.3.rel1.win32_1.1.100.202309141235/tools/bin/../lib/gcc/arm-none-eabi/11.3.1/thumb/v7-m/nofp/crtbegin.o
  .ARM.attributes
-                0x000000000000004a       0x2d ./Core/Src/Exercise3.o
+                0x000000000000004a       0x2d ./Core/Src/Exercise10.o
  .ARM.attributes
-                0x0000000000000077       0x2d ./Core/Src/Exercise4.o
+                0x0000000000000077       0x2d ./Core/Src/Exercise7.o
  .ARM.attributes
-                0x00000000000000a4       0x2d ./Core/Src/Exercise5.o
+                0x00000000000000a4       0x2d ./Core/Src/Exercise8.o
  .ARM.attributes
                 0x00000000000000d1       0x2d ./Core/Src/main.o
  .ARM.attributes
@@ -2799,9 +3273,9 @@ LOAD D:/STM32Cube/STM32CubeIDE_1.14.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.
 .comment        0x0000000000000000       0x43
  .comment       0x0000000000000000       0x43 D:/STM32Cube/STM32CubeIDE_1.14.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.11.3.rel1.win32_1.1.100.202309141235/tools/bin/../lib/gcc/arm-none-eabi/11.3.1/thumb/v7-m/nofp/crtbegin.o
                                          0x44 (size before relaxing)
- .comment       0x0000000000000043       0x44 ./Core/Src/Exercise3.o
- .comment       0x0000000000000043       0x44 ./Core/Src/Exercise4.o
- .comment       0x0000000000000043       0x44 ./Core/Src/Exercise5.o
+ .comment       0x0000000000000043       0x44 ./Core/Src/Exercise10.o
+ .comment       0x0000000000000043       0x44 ./Core/Src/Exercise7.o
+ .comment       0x0000000000000043       0x44 ./Core/Src/Exercise8.o
  .comment       0x0000000000000043       0x44 ./Core/Src/main.o
  .comment       0x0000000000000043       0x44 ./Core/Src/stm32f1xx_hal_msp.o
  .comment       0x0000000000000043       0x44 ./Core/Src/stm32f1xx_it.o
@@ -2811,157 +3285,156 @@ LOAD D:/STM32Cube/STM32CubeIDE_1.14.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.
  .comment       0x0000000000000043       0x44 ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio.o
  .comment       0x0000000000000043       0x44 ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.o
 
-.debug_info     0x0000000000000000     0x2eb8
- .debug_info    0x0000000000000000      0x26b ./Core/Src/Exercise3.o
- .debug_info    0x000000000000026b      0x22f ./Core/Src/Exercise4.o
- .debug_info    0x000000000000049a      0x1b5 ./Core/Src/Exercise5.o
- .debug_info    0x000000000000064f      0x4d9 ./Core/Src/main.o
- .debug_info    0x0000000000000b28      0x169 ./Core/Src/stm32f1xx_hal_msp.o
- .debug_info    0x0000000000000c91      0x113 ./Core/Src/stm32f1xx_it.o
- .debug_info    0x0000000000000da4      0x222 ./Core/Src/system_stm32f1xx.o
- .debug_info    0x0000000000000fc6       0x23 ./Core/Startup/startup_stm32f103c6ux.o
- .debug_info    0x0000000000000fe9      0x6e6 ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.o
- .debug_info    0x00000000000016cf      0xa69 ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.o
- .debug_info    0x0000000000002138      0x5ab ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio.o
- .debug_info    0x00000000000026e3      0x7d5 ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.o
+.debug_info     0x0000000000000000     0x2d8f
+ .debug_info    0x0000000000000000      0x11a ./Core/Src/Exercise10.o
+ .debug_info    0x000000000000011a      0x20a ./Core/Src/Exercise7.o
+ .debug_info    0x0000000000000324      0x202 ./Core/Src/Exercise8.o
+ .debug_info    0x0000000000000526      0x4d9 ./Core/Src/main.o
+ .debug_info    0x00000000000009ff      0x169 ./Core/Src/stm32f1xx_hal_msp.o
+ .debug_info    0x0000000000000b68      0x113 ./Core/Src/stm32f1xx_it.o
+ .debug_info    0x0000000000000c7b      0x222 ./Core/Src/system_stm32f1xx.o
+ .debug_info    0x0000000000000e9d       0x23 ./Core/Startup/startup_stm32f103c6ux.o
+ .debug_info    0x0000000000000ec0      0x6e6 ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.o
+ .debug_info    0x00000000000015a6      0xa69 ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.o
+ .debug_info    0x000000000000200f      0x5ab ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio.o
+ .debug_info    0x00000000000025ba      0x7d5 ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.o
 
-.debug_abbrev   0x0000000000000000     0x119a
- .debug_abbrev  0x0000000000000000      0x119 ./Core/Src/Exercise3.o
- .debug_abbrev  0x0000000000000119      0x176 ./Core/Src/Exercise4.o
- .debug_abbrev  0x000000000000028f       0xe5 ./Core/Src/Exercise5.o
- .debug_abbrev  0x0000000000000374      0x226 ./Core/Src/main.o
- .debug_abbrev  0x000000000000059a       0xc6 ./Core/Src/stm32f1xx_hal_msp.o
- .debug_abbrev  0x0000000000000660       0x73 ./Core/Src/stm32f1xx_it.o
- .debug_abbrev  0x00000000000006d3      0x13f ./Core/Src/system_stm32f1xx.o
- .debug_abbrev  0x0000000000000812       0x12 ./Core/Startup/startup_stm32f103c6ux.o
- .debug_abbrev  0x0000000000000824      0x201 ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.o
- .debug_abbrev  0x0000000000000a25      0x2f8 ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.o
- .debug_abbrev  0x0000000000000d1d      0x1ca ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio.o
- .debug_abbrev  0x0000000000000ee7      0x2b3 ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.o
+.debug_abbrev   0x0000000000000000     0x115a
+ .debug_abbrev  0x0000000000000000       0xac ./Core/Src/Exercise10.o
+ .debug_abbrev  0x00000000000000ac      0x127 ./Core/Src/Exercise7.o
+ .debug_abbrev  0x00000000000001d3      0x161 ./Core/Src/Exercise8.o
+ .debug_abbrev  0x0000000000000334      0x226 ./Core/Src/main.o
+ .debug_abbrev  0x000000000000055a       0xc6 ./Core/Src/stm32f1xx_hal_msp.o
+ .debug_abbrev  0x0000000000000620       0x73 ./Core/Src/stm32f1xx_it.o
+ .debug_abbrev  0x0000000000000693      0x13f ./Core/Src/system_stm32f1xx.o
+ .debug_abbrev  0x00000000000007d2       0x12 ./Core/Startup/startup_stm32f103c6ux.o
+ .debug_abbrev  0x00000000000007e4      0x201 ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.o
+ .debug_abbrev  0x00000000000009e5      0x2f8 ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.o
+ .debug_abbrev  0x0000000000000cdd      0x1ca ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio.o
+ .debug_abbrev  0x0000000000000ea7      0x2b3 ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.o
 
-.debug_aranges  0x0000000000000000      0x470
+.debug_aranges  0x0000000000000000      0x450
  .debug_aranges
-                0x0000000000000000       0x48 ./Core/Src/Exercise3.o
+                0x0000000000000000       0x20 ./Core/Src/Exercise10.o
  .debug_aranges
-                0x0000000000000048       0x30 ./Core/Src/Exercise4.o
+                0x0000000000000020       0x30 ./Core/Src/Exercise7.o
  .debug_aranges
-                0x0000000000000078       0x20 ./Core/Src/Exercise5.o
+                0x0000000000000050       0x28 ./Core/Src/Exercise8.o
  .debug_aranges
-                0x0000000000000098       0x40 ./Core/Src/main.o
+                0x0000000000000078       0x40 ./Core/Src/main.o
  .debug_aranges
-                0x00000000000000d8       0x20 ./Core/Src/stm32f1xx_hal_msp.o
+                0x00000000000000b8       0x20 ./Core/Src/stm32f1xx_hal_msp.o
  .debug_aranges
-                0x00000000000000f8       0x60 ./Core/Src/stm32f1xx_it.o
+                0x00000000000000d8       0x60 ./Core/Src/stm32f1xx_it.o
  .debug_aranges
-                0x0000000000000158       0x28 ./Core/Src/system_stm32f1xx.o
+                0x0000000000000138       0x28 ./Core/Src/system_stm32f1xx.o
  .debug_aranges
-                0x0000000000000180       0x28 ./Core/Startup/startup_stm32f103c6ux.o
+                0x0000000000000160       0x28 ./Core/Startup/startup_stm32f103c6ux.o
  .debug_aranges
-                0x00000000000001a8       0xe0 ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.o
+                0x0000000000000188       0xe0 ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.o
  .debug_aranges
-                0x0000000000000288      0x100 ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.o
+                0x0000000000000268      0x100 ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.o
  .debug_aranges
-                0x0000000000000388       0x58 ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio.o
+                0x0000000000000368       0x58 ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio.o
  .debug_aranges
-                0x00000000000003e0       0x90 ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.o
+                0x00000000000003c0       0x90 ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.o
 
 .debug_rnglists
-                0x0000000000000000      0x325
+                0x0000000000000000      0x30c
  .debug_rnglists
-                0x0000000000000000       0x32 ./Core/Src/Exercise3.o
+                0x0000000000000000       0x14 ./Core/Src/Exercise10.o
  .debug_rnglists
-                0x0000000000000032       0x21 ./Core/Src/Exercise4.o
+                0x0000000000000014       0x20 ./Core/Src/Exercise7.o
  .debug_rnglists
-                0x0000000000000053       0x14 ./Core/Src/Exercise5.o
+                0x0000000000000034       0x1a ./Core/Src/Exercise8.o
  .debug_rnglists
-                0x0000000000000067       0x2c ./Core/Src/main.o
+                0x000000000000004e       0x2c ./Core/Src/main.o
  .debug_rnglists
-                0x0000000000000093       0x13 ./Core/Src/stm32f1xx_hal_msp.o
+                0x000000000000007a       0x13 ./Core/Src/stm32f1xx_hal_msp.o
  .debug_rnglists
-                0x00000000000000a6       0x43 ./Core/Src/stm32f1xx_it.o
+                0x000000000000008d       0x43 ./Core/Src/stm32f1xx_it.o
  .debug_rnglists
-                0x00000000000000e9       0x1a ./Core/Src/system_stm32f1xx.o
+                0x00000000000000d0       0x1a ./Core/Src/system_stm32f1xx.o
  .debug_rnglists
-                0x0000000000000103       0x19 ./Core/Startup/startup_stm32f103c6ux.o
+                0x00000000000000ea       0x19 ./Core/Startup/startup_stm32f103c6ux.o
  .debug_rnglists
-                0x000000000000011c       0xa3 ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.o
+                0x0000000000000103       0xa3 ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.o
  .debug_rnglists
-                0x00000000000001bf       0xbb ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.o
+                0x00000000000001a6       0xbb ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.o
  .debug_rnglists
-                0x000000000000027a       0x3f ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio.o
+                0x0000000000000261       0x3f ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio.o
  .debug_rnglists
-                0x00000000000002b9       0x6c ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.o
+                0x00000000000002a0       0x6c ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.o
 
-.debug_macro    0x0000000000000000     0x1266
- .debug_macro   0x0000000000000000      0x1a0 ./Core/Src/Exercise3.o
- .debug_macro   0x00000000000001a0       0x1c ./Core/Src/Exercise3.o
- .debug_macro   0x00000000000001bc      0x19b ./Core/Src/Exercise4.o
- .debug_macro   0x0000000000000357      0x1ae ./Core/Src/Exercise5.o
- .debug_macro   0x0000000000000505       0x22 ./Core/Src/Exercise5.o
- .debug_macro   0x0000000000000527      0x1d2 ./Core/Src/main.o
- .debug_macro   0x00000000000006f9       0x16 ./Core/Src/main.o
- .debug_macro   0x000000000000070f      0x191 ./Core/Src/stm32f1xx_hal_msp.o
- .debug_macro   0x00000000000008a0      0x19b ./Core/Src/stm32f1xx_it.o
- .debug_macro   0x0000000000000a3b      0x182 ./Core/Src/system_stm32f1xx.o
- .debug_macro   0x0000000000000bbd      0x1a6 ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.o
- .debug_macro   0x0000000000000d63      0x182 ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.o
- .debug_macro   0x0000000000000ee5      0x1ed ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio.o
- .debug_macro   0x00000000000010d2      0x194 ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.o
+.debug_macro    0x0000000000000000     0x128b
+ .debug_macro   0x0000000000000000      0x1b9 ./Core/Src/Exercise10.o
+ .debug_macro   0x00000000000001b9      0x19b ./Core/Src/Exercise7.o
+ .debug_macro   0x0000000000000354      0x1a5 ./Core/Src/Exercise8.o
+ .debug_macro   0x00000000000004f9      0x20f ./Core/Src/main.o
+ .debug_macro   0x0000000000000708       0x16 ./Core/Src/main.o
+ .debug_macro   0x000000000000071e       0x16 ./Core/Src/main.o
+ .debug_macro   0x0000000000000734      0x191 ./Core/Src/stm32f1xx_hal_msp.o
+ .debug_macro   0x00000000000008c5      0x19b ./Core/Src/stm32f1xx_it.o
+ .debug_macro   0x0000000000000a60      0x182 ./Core/Src/system_stm32f1xx.o
+ .debug_macro   0x0000000000000be2      0x1a6 ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.o
+ .debug_macro   0x0000000000000d88      0x182 ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.o
+ .debug_macro   0x0000000000000f0a      0x1ed ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio.o
+ .debug_macro   0x00000000000010f7      0x194 ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.o
 
-.debug_line     0x0000000000000000     0x5f9a
- .debug_line    0x0000000000000000      0x794 ./Core/Src/Exercise3.o
- .debug_line    0x0000000000000794      0x748 ./Core/Src/Exercise4.o
- .debug_line    0x0000000000000edc      0x798 ./Core/Src/Exercise5.o
- .debug_line    0x0000000000001674      0x7b5 ./Core/Src/main.o
- .debug_line    0x0000000000001e29      0x6a8 ./Core/Src/stm32f1xx_hal_msp.o
- .debug_line    0x00000000000024d1      0x76a ./Core/Src/stm32f1xx_it.o
- .debug_line    0x0000000000002c3b      0x726 ./Core/Src/system_stm32f1xx.o
- .debug_line    0x0000000000003361       0x78 ./Core/Startup/startup_stm32f103c6ux.o
- .debug_line    0x00000000000033d9      0x953 ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.o
- .debug_line    0x0000000000003d2c      0xb3b ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.o
- .debug_line    0x0000000000004867      0x9d7 ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio.o
- .debug_line    0x000000000000523e      0xd5c ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.o
+.debug_line     0x0000000000000000     0x5ea7
+ .debug_line    0x0000000000000000      0x710 ./Core/Src/Exercise10.o
+ .debug_line    0x0000000000000710      0x71b ./Core/Src/Exercise7.o
+ .debug_line    0x0000000000000e2b      0x708 ./Core/Src/Exercise8.o
+ .debug_line    0x0000000000001533      0x803 ./Core/Src/main.o
+ .debug_line    0x0000000000001d36      0x6a8 ./Core/Src/stm32f1xx_hal_msp.o
+ .debug_line    0x00000000000023de      0x76a ./Core/Src/stm32f1xx_it.o
+ .debug_line    0x0000000000002b48      0x726 ./Core/Src/system_stm32f1xx.o
+ .debug_line    0x000000000000326e       0x78 ./Core/Startup/startup_stm32f103c6ux.o
+ .debug_line    0x00000000000032e6      0x953 ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.o
+ .debug_line    0x0000000000003c39      0xb3b ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.o
+ .debug_line    0x0000000000004774      0x9d7 ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio.o
+ .debug_line    0x000000000000514b      0xd5c ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.o
 
-.debug_str      0x0000000000000000    0x79da1
- .debug_str     0x0000000000000000    0x78abc ./Core/Src/Exercise3.o
-                                      0x78df8 (size before relaxing)
- .debug_str     0x0000000000078abc       0x6d ./Core/Src/Exercise4.o
-                                      0x78d4b (size before relaxing)
- .debug_str     0x0000000000078b29       0x51 ./Core/Src/Exercise5.o
-                                      0x78ddc (size before relaxing)
- .debug_str     0x0000000000078b7a      0x2be ./Core/Src/main.o
-                                      0x79013 (size before relaxing)
- .debug_str     0x0000000000078e38       0x2c ./Core/Src/stm32f1xx_hal_msp.o
-                                      0x78cd7 (size before relaxing)
- .debug_str     0x0000000000078e64       0xc9 ./Core/Src/stm32f1xx_it.o
-                                      0x78d1a (size before relaxing)
- .debug_str     0x0000000000078f2d       0x7e ./Core/Src/system_stm32f1xx.o
+.debug_str      0x0000000000000000    0x79fb8
+ .debug_str     0x0000000000000000    0x78be9 ./Core/Src/Exercise10.o
+                                      0x78f06 (size before relaxing)
+ .debug_str     0x0000000000078be9       0xce ./Core/Src/Exercise7.o
+                                      0x78f60 (size before relaxing)
+ .debug_str     0x0000000000078cb7       0x33 ./Core/Src/Exercise8.o
+                                      0x78f51 (size before relaxing)
+ .debug_str     0x0000000000078cea      0x365 ./Core/Src/main.o
+                                      0x79281 (size before relaxing)
+ .debug_str     0x000000000007904f       0x2c ./Core/Src/stm32f1xx_hal_msp.o
+                                      0x78ece (size before relaxing)
+ .debug_str     0x000000000007907b       0xc9 ./Core/Src/stm32f1xx_it.o
+                                      0x78f11 (size before relaxing)
+ .debug_str     0x0000000000079144       0x7e ./Core/Src/system_stm32f1xx.o
                                       0x7896d (size before relaxing)
- .debug_str     0x0000000000078fab       0x34 ./Core/Startup/startup_stm32f103c6ux.o
+ .debug_str     0x00000000000791c2       0x34 ./Core/Startup/startup_stm32f103c6ux.o
                                          0x51 (size before relaxing)
- .debug_str     0x0000000000078fdf      0x5cd ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.o
+ .debug_str     0x00000000000791f6      0x5cd ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.o
                                       0x79066 (size before relaxing)
- .debug_str     0x00000000000795ac      0x2c5 ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.o
+ .debug_str     0x00000000000797c3      0x2c5 ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.o
                                       0x78fb2 (size before relaxing)
- .debug_str     0x0000000000079871      0x307 ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio.o
+ .debug_str     0x0000000000079a88      0x307 ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio.o
                                       0x78cf3 (size before relaxing)
- .debug_str     0x0000000000079b78      0x229 ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.o
+ .debug_str     0x0000000000079d8f      0x229 ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.o
                                       0x78d9c (size before relaxing)
 
-.debug_frame    0x0000000000000000      0xea0
- .debug_frame   0x0000000000000000       0xb8 ./Core/Src/Exercise3.o
- .debug_frame   0x00000000000000b8       0x74 ./Core/Src/Exercise4.o
- .debug_frame   0x000000000000012c       0x2c ./Core/Src/Exercise5.o
- .debug_frame   0x0000000000000158       0xa8 ./Core/Src/main.o
- .debug_frame   0x0000000000000200       0x38 ./Core/Src/stm32f1xx_hal_msp.o
- .debug_frame   0x0000000000000238      0x104 ./Core/Src/stm32f1xx_it.o
- .debug_frame   0x000000000000033c       0x58 ./Core/Src/system_stm32f1xx.o
- .debug_frame   0x0000000000000394      0x334 ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.o
- .debug_frame   0x00000000000006c8      0x428 ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.o
- .debug_frame   0x0000000000000af0      0x14c ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio.o
- .debug_frame   0x0000000000000c3c      0x218 ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.o
- .debug_frame   0x0000000000000e54       0x20 D:/STM32Cube/STM32CubeIDE_1.14.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.11.3.rel1.win32_1.1.100.202309141235/tools/bin/../lib/gcc/arm-none-eabi/11.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-memset.o)
- .debug_frame   0x0000000000000e74       0x2c D:/STM32Cube/STM32CubeIDE_1.14.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.11.3.rel1.win32_1.1.100.202309141235/tools/bin/../lib/gcc/arm-none-eabi/11.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-init.o)
+.debug_frame    0x0000000000000000      0xe28
+ .debug_frame   0x0000000000000000       0x2c ./Core/Src/Exercise10.o
+ .debug_frame   0x000000000000002c       0x64 ./Core/Src/Exercise7.o
+ .debug_frame   0x0000000000000090       0x50 ./Core/Src/Exercise8.o
+ .debug_frame   0x00000000000000e0       0xa8 ./Core/Src/main.o
+ .debug_frame   0x0000000000000188       0x38 ./Core/Src/stm32f1xx_hal_msp.o
+ .debug_frame   0x00000000000001c0      0x104 ./Core/Src/stm32f1xx_it.o
+ .debug_frame   0x00000000000002c4       0x58 ./Core/Src/system_stm32f1xx.o
+ .debug_frame   0x000000000000031c      0x334 ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.o
+ .debug_frame   0x0000000000000650      0x428 ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.o
+ .debug_frame   0x0000000000000a78      0x14c ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio.o
+ .debug_frame   0x0000000000000bc4      0x218 ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.o
+ .debug_frame   0x0000000000000ddc       0x20 D:/STM32Cube/STM32CubeIDE_1.14.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.11.3.rel1.win32_1.1.100.202309141235/tools/bin/../lib/gcc/arm-none-eabi/11.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-memset.o)
+ .debug_frame   0x0000000000000dfc       0x2c D:/STM32Cube/STM32CubeIDE_1.14.1/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.11.3.rel1.win32_1.1.100.202309141235/tools/bin/../lib/gcc/arm-none-eabi/11.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-init.o)
 
 .debug_line_str
                 0x0000000000000000       0x45

@@ -90,8 +90,8 @@ void Error_Handler(void);
 #define SEG7_G1_GPIO_Port GPIOB
 #define CLK11_Pin GPIO_PIN_14
 #define CLK11_GPIO_Port GPIOB
-#define CLK12_Pin GPIO_PIN_15
-#define CLK12_GPIO_Port GPIOB
+#define CLK0_Pin GPIO_PIN_15
+#define CLK0_GPIO_Port GPIOB
 #define LED_RED_1_Pin GPIO_PIN_8
 #define LED_RED_1_GPIO_Port GPIOA
 #define LED_YELLOW_1_Pin GPIO_PIN_9

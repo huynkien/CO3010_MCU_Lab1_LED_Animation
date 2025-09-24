@@ -25,7 +25,7 @@ enum trafic_status {
 };
 
 extern uint8_t light_status;
-extern uint8_t ex3_counter;
+extern uint16_t ex3_counter;
 
 extern uint16_t yellow_time;
 extern uint16_t green_time;

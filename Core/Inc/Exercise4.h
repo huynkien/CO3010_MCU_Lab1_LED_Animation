@@ -11,6 +11,7 @@
 #include "main.h"
 
 extern uint8_t ex4_counter;
+extern uint8_t num;
 extern const uint8_t SEG7_MAT[10];
 
 void display7SEG(uint8_t num);

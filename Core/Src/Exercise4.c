@@ -7,7 +7,8 @@
 
 #include "Exercise4.h"
 
-uint8_t ex4_counter = 0;
+uint8_t ex4_counter = 100;
+uint8_t  num = 0;
 
 const uint8_t SEG7_MAT[10] = {
 	0X3F, // 0: a b c d e f
@@ -43,10 +44,86 @@ void display7SEG_1(uint8_t num) {
 }
 
 void Exercise4() {
-	if (ex4_counter >= 0 && ex4_counter <= 9) {
-		display7SEG(SEG7_MAT[ex4_counter]);
-		if (ex4_counter == 9) ex4_counter = -1;
+//	if (ex4_counter >= 0 && ex4_counter <= 9) {
+//		display7SEG(SEG7_MAT[ex4_counter]);
+//		if (ex4_counter == 9) ex4_counter = -1;
+//	}
+//	ex4_counter++;
+////	HAL_Delay(1000);
+	switch(num)
+	{
+		case 0:
+			display7SEG(SEG7_MAT[0]);
+			if (ex4_counter == 0) {
+				num  = 1;
+				ex4_counter = 100;
+			}
+			break;
+		case 1:
+			display7SEG(SEG7_MAT[1]);
+			if (ex4_counter == 0) {
+				num  = 2;
+				ex4_counter = 100;
+			}
+			break;
+		case 2:
+			display7SEG(SEG7_MAT[2]);
+			if (ex4_counter == 0) {
+				num  = 3;
+				ex4_counter = 100;
+			}
+			break;
+		case 3:
+			display7SEG(SEG7_MAT[3]);
+			if (ex4_counter == 0) {
+				num  = 4;
+				ex4_counter = 100;
+			}
+			break;
+		case 4:
+			display7SEG(SEG7_MAT[4]);
+			if (ex4_counter == 0) {
+				num  = 5;
+				ex4_counter = 100;
+			}
+			break;
+		case 5:
+			display7SEG(SEG7_MAT[5]);
+			if (ex4_counter == 0) {
+				num  = 6;
+				ex4_counter = 100;
+			}
+			break;
+		case 6:
+			display7SEG(SEG7_MAT[6]);
+			if (ex4_counter == 0) {
+				num  = 7;
+				ex4_counter = 100;
+			}
+			break;
+		case 7:
+			display7SEG(SEG7_MAT[7]);
+			if (ex4_counter == 0) {
+				num  = 8;
+				ex4_counter = 100;
+			}
+			break;
+		case 8:
+			display7SEG(SEG7_MAT[8]);
+			if (ex4_counter == 0) {
+				num  = 9;
+				ex4_counter = 100;
+			}
+			break;
+		case 9:
+			display7SEG(SEG7_MAT[9]);
+			if (ex4_counter == 0) {
+				num  = 0;
+				ex4_counter = 100;
+			}
+			break;
+		default:
+			break;
 	}
-	ex4_counter++;
-	HAL_Delay(1000);
+	ex4_counter--;
 }

@@ -12,8 +12,8 @@
 
 void Exercise1();
 
-#define X1_LED_ON  0
-#define X1_LED_OFF 1
+#define X1_LED_ON  1
+#define X1_LED_OFF 0
 
 extern uint8_t ex1_counter;
 extern uint8_t led_red_state;

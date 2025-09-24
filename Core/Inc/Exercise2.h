@@ -10,10 +10,10 @@
 
 #include "main.h"
 
-#define X2_LED_ON  0
-#define X2_LED_OFF 1
+#define X2_LED_ON  1
+#define X2_LED_OFF 0
 
-extern uint8_t ex2_counter;
+extern uint16_t ex2_counter;
 extern uint8_t traffic_light_status;
 
 enum traffic_light_state {
