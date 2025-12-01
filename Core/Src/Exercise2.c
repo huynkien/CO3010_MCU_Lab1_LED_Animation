@@ -13,28 +13,28 @@ uint16_t ex2_counter = 100;
 void Exercise2() {
 	switch(traffic_light_status)
 	{
-		case IDLE_EX2:
+		case IDLE_EX2: //init state
 			Idle();
 			if (!ex2_counter) {
 				traffic_light_status = RED;
 				ex2_counter = 500;
 			}
 			break;
-		case RED:
+		case RED: //only Red LED on
 			Red_on();
 			if (!ex2_counter) {
 				traffic_light_status = YELLOW;
 				ex2_counter = 200;
 			}
 			break;
-		case YELLOW:
+		case YELLOW: //only Yellow LED on
 			Yellow_on();
 			if (!ex2_counter) {
 				traffic_light_status = GREEN;
 				ex2_counter = 300;
 			}
 			break;
-		case GREEN:
+		case GREEN: //only Green LED on
 			Green_on();
 			if (!ex2_counter) {
 				traffic_light_status = RED;
@@ -46,7 +46,6 @@ void Exercise2() {
 
 	}
 	ex2_counter--;
-//	HAL_Delay(1000);
 }
 
 void Idle() {

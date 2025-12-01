@@ -126,7 +126,7 @@ int main(void)
   while (1)
   {
     /* USER CODE END WHILE */
-	  Exercise10();
+	  Exercise2();
 	  HAL_Delay(10);
     /* USER CODE BEGIN 3 */
   }

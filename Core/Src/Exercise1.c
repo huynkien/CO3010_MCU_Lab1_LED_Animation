@@ -8,10 +8,8 @@
 #include "Exercise1.h"
 
 uint8_t ex1_counter = 200;
-
 uint8_t led_red_state = X1_LED_OFF;
 uint8_t led_yellow_state = X1_LED_OFF;
-
 void Exercise1() {
 	ex1_counter--;
 	if (!ex1_counter) {
@@ -27,6 +25,5 @@ void Exercise1() {
 		}
 		ex1_counter = 200;
 	}
-//	HAL_Delay(1000);
 }
 

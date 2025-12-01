@@ -12,8 +12,6 @@
 #include "Exercise3.h"
 #include "Exercise4.h"
 
-//extern uint8_t road1_time_cnt;
-//extern uint8_t road1_time_cnt;
 extern uint8_t ex5_light_status;
 extern uint16_t ex5_counter;
 

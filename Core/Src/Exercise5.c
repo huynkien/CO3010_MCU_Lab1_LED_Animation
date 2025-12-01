@@ -124,5 +124,4 @@ void Exercise5() {
 		break;
 	}
 	ex5_counter--;
-//	HAL_Delay(1000);
 }

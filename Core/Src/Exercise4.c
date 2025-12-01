@@ -44,12 +44,6 @@ void display7SEG_1(uint8_t num) {
 }
 
 void Exercise4() {
-//	if (ex4_counter >= 0 && ex4_counter <= 9) {
-//		display7SEG(SEG7_MAT[ex4_counter]);
-//		if (ex4_counter == 9) ex4_counter = -1;
-//	}
-//	ex4_counter++;
-////	HAL_Delay(1000);
 	switch(num)
 	{
 		case 0:
